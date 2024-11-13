@@ -7,6 +7,9 @@
 
 ---
 
+<details>
+  <summary>Tabla de contenidos</summary>
+
 - [Introducción](#introducción)
   - [Resumen del juego](#resumen-del-juego)
   - [Inspiración](#inspiración)
@@ -30,7 +33,7 @@
     - [Reinicio de tablero](#reinicio-de-tablero)
 - [Arte](#arte)
   - [Temática](#temática)
-  - [Diseño](#diseño)
+  - [Interfaz](#interfaz)
 - [Audio](#audio)
   - [Música](#música)
   - [Efectos de sonido](#efectos-de-sonido)
@@ -39,6 +42,8 @@
   - [Controles](#controles)
     - [Ratón](#ratón)
     - [Mando](#mando)
+
+</details>
 
 ---
 
@@ -51,8 +56,6 @@ Juego de memoria sobre salvar animales en peligro de extinción usando su espír
 ### Inspiración
 
 #### Inscryption
-
-
 
 Inscryption dibuja esa idea principal de un juego de cartas que no es terrorífico en sí, pero genera cierta tensión al jugador. También, las cartas con animales que tienen habilidades bastante similares.
 
@@ -100,8 +103,6 @@ Las cartas de ataque en este juego no son la única y principal forma de avanzar
 
 ### Mecánicas principales
 
-TODO: Añadir imagenes
-
 #### Parejas
 
 Para poder tomar una acción, dos cartas iguales deben ser escogidas. Si se escogen dos cartas sin ser pareja, se pierde el turno.
@@ -112,9 +113,15 @@ Para poder tomar una acción, dos cartas iguales deben ser escogidas. Si se esco
 
 El objetivo del jugador es acabar con la del boss, sin que la suya llegue a 0. El jugador usará esta vida como recurso para poder descubrir el tablero.
 
+![Barra de vida de The Binding Of Isaac](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/barraDeVida.png)
+
+![Otro ejemplo de barra de vida](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/barraDeVida2.png)
+
 #### Combat log
 
 El combat log, que usualmente informará de lo que ocurre en combate, cuando el jugador esté buscando una pareja, dará una pista sobre el siguiente movimiento del boss, para que el jugador pueda planear.
+
+![Ejemplo de combat log](https://i.redd.it/rul8j8xgkd001.png)
 
 ### Mecánicas secundarias
 
@@ -122,14 +129,22 @@ El combat log, que usualmente informará de lo que ocurre en combate, cuando el 
 
 Hay dos cartas que no necesitan una pareja para ser activadas, una con un efecto bueno y otra malo.
 
+<img height="480" src="https://cardotaku.com/cdn/shop/files/deck-card-1-5.png" alt="Ejemplo carta buena"/>
+<img height="480" src="https://commondatastorage.googleapis.com/images.pricecharting.com/7bf36fb67d1c043c7990cdc5bb25e39f604dd312d8f400590de887427ba50268/1600.jpg" alt="Ejemplo carta mala"/>
+
 #### Ataques especiales y cartas de boss
 
 Cada boss tiene un ataque único con efectos distintos.
 Cuando el jugador derrota al boss, este se convierte en una carta que aplica ese ataque.
 
+![Ejemplo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
+
 #### Reinicio de tablero
 
 Una vez el jugador haya hecho al menos tres parejas, podrá reiniciar el tablero de cartas.
+
+<img height="480" src="https://images.wikidexcdn.net/mwuploads/wikidex/thumb/b/bc/latest/20190730221013/Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png/640px-Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png" alt="Ejemplo carta buena"/>
+
 
 ## Arte
 
@@ -137,9 +152,13 @@ Una vez el jugador haya hecho al menos tres parejas, podrá reiniciar el tablero
 
 La paleta centra como color de acento el rojo, y un negro y blanco no radical pero bastante llamativo, utilizando un beige para las cartas. La idea es tomar un estilo de fantasía oscura.
 
-### Diseño
+![Lobo oscuro](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
+
+### Interfaz
 
 Media pantalla se usará para pistas visuales y narrativa, mientras que la otra mitad es la que contendrá el tablero. La idea es llevar un estilo muy natural, no sobrecargando de elementos innecesarios la pantalla del jugador.
+
+![Lobo oscuro](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/garabato.png)
 
 ## Audio
 
