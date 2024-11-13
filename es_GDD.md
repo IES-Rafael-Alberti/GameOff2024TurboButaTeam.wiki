@@ -146,7 +146,7 @@ Cuando el jugador derrota al boss, este se convierte en una carta que aplica ese
 
 > ![Ejemplo de carta especial con una ilustración de un animal e iconos que indican su efecto](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
 >
-> Source: TODO: Add source
+> Source: #TODO: Add source
 
 #### Reinicio de tablero
 
@@ -164,7 +164,7 @@ La paleta centra como color de acento el rojo, y un negro y blanco no radical pe
 
 > ![Ilustración con contraste de negro y rojo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
 >
-> Source: TODO: Add source
+> Source: #TODO: Add source
 
 ### Interfaz
 
@@ -185,6 +185,8 @@ En otros casos, se utilizará sonido ambiental de bosque para mejorar la inversi
 Para crear un sentimiento inmersivo los efectos de sonido son clave, pero estos deben encajar en el contexto (un bosque), y los que no lo hagan, ser sutiles/pocos. Sin embargo, es importante incluir estos sonidos como feedback al jugador de su progreso.
 
 ## Experiencia de juego \*
+
+#TODO: Añadir experiencia de juego
 
 ### UI\*
 

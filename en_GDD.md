@@ -146,9 +146,9 @@ There are two cards that don’t need a pair to be activated, with a good and ba
 Each boss has a special attack with different effects.
 When the player defeats a boss, this one will become a card that will apply this attack.
 
->![Example of a special card with an ilustration of an animal and icons indicating the effects](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
+> ![Example of a special card with an ilustration of an animal and icons indicating the effects](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
 >
-> Source: TODO: Add source
+> Source: #TODO: Add source
 
 #### Board reset
 
@@ -156,7 +156,7 @@ Once the player has made at leat three pairs, the board will be able to be reset
 
 > <img height="480" src="https://images.wikidexcdn.net/mwuploads/wikidex/thumb/b/bc/latest/20190730221013/Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png/640px-Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png" alt="Ejemplo carta buena"/>
 >
-> Source: [Wikidex](https://www.wikidex.net/wiki/Sello_Reinicio_(TCG))
+> Source: [Wikidex](<https://www.wikidex.net/wiki/Sello_Reinicio_(TCG)>)
 
 ## Art
 
@@ -166,7 +166,7 @@ The palette centers red as the main accent color, and a non-radical black and wh
 
 > ![Black and red contrast illustration](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
 >
-> Source: TODO: Add source
+> Source: #TODO: Add source
 
 ### Interface
 
@@ -188,6 +188,8 @@ To immerse the player even more, SFX are key, but these must fit on the context 
 However, it’s important to include these sounds as feedback for the player of their progress.
 
 ## Game Experience\*
+
+#TODO: Add game experience
 
 ### UI\*
 
