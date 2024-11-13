@@ -1,5 +1,3 @@
-
-
 <div align="center">
 
 # Extint Spirit - Turbo Buta Team

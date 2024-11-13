@@ -37,7 +37,7 @@
 - [Audio](#audio)
   - [Música](#música)
   - [Efectos de sonido](#efectos-de-sonido)
-- [Game Experience\*](#game-experience)
+- [Experiencia de juego \*](#experiencia-de-juego-)
   - [UI\*](#ui)
   - [Controles](#controles)
     - [Ratón](#ratón)
@@ -59,13 +59,17 @@ Juego de memoria sobre salvar animales en peligro de extinción usando su espír
 
 Inscryption dibuja esa idea principal de un juego de cartas que no es terrorífico en sí, pero genera cierta tensión al jugador. También, las cartas con animales que tienen habilidades bastante similares.
 
-![Inscryption Gameplay](https://platform.polygon.com/wp-content/uploads/sites/2/2024/10/inscryption.jpg)
+> ![Inscryption Gameplay](https://platform.polygon.com/wp-content/uploads/sites/2/2024/10/inscryption.jpg)
+>
+> Source: [IGDB](https://www.igdb.com/games/inscryption/screenshots)
 
 #### Undertale
 
 El concepto que cogemos de Undertale es básicamente el de ocupar media pantalla sólo para el factor narrativo de estar viendo al boss pelear con nosotros y dialogar con él.
 
-![Undertale Gameplay](https://www.rpg-o-mania.com/layout/covfefe/battlesystems/semi-action/undertale.png)
+> ![Undertale Gameplay](https://www.rpg-o-mania.com/layout/covfefe/battlesystems/semi-action/undertale.png)
+>
+> Source: [RPG-O-Mania](https://www.rpg-o-mania.com/coverage_battlesystems_undertale.php)
 
 ### Experiencia de jugador
 
@@ -113,15 +117,17 @@ Para poder tomar una acción, dos cartas iguales deben ser escogidas. Si se esco
 
 El objetivo del jugador es acabar con la del boss, sin que la suya llegue a 0. El jugador usará esta vida como recurso para poder descubrir el tablero.
 
-![Barra de vida de The Binding Of Isaac](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/barraDeVida.png)
-
-![Otro ejemplo de barra de vida](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/barraDeVida2.png)
+> ![Barra de vida de The Binding Of Isaac](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/barraDeVida.png)
+>
+> Source: [The Binding Of Isaac Better Boss Bar Mod](https://steamcommunity.com/sharedfiles/filedetails/?id=834198360)
 
 #### Combat log
 
 El combat log, que usualmente informará de lo que ocurre en combate, cuando el jugador esté buscando una pareja, dará una pista sobre el siguiente movimiento del boss, para que el jugador pueda planear.
 
-![Ejemplo de combat log](https://i.redd.it/rul8j8xgkd001.png)
+> ![Ejemplo de combat log Dota 2](https://i.redd.it/rul8j8xgkd001.png)
+>
+> Source: [Post de Reddit](https://www.reddit.com/r/pathofexile/comments/7fpb0d/wish_we_had_combat_log_like_this_to_explain_what/)
 
 ### Mecánicas secundarias
 
@@ -129,22 +135,26 @@ El combat log, que usualmente informará de lo que ocurre en combate, cuando el 
 
 Hay dos cartas que no necesitan una pareja para ser activadas, una con un efecto bueno y otra malo.
 
-<img height="480" src="https://cardotaku.com/cdn/shop/files/deck-card-1-5.png" alt="Ejemplo carta buena"/>
-<img height="480" src="https://commondatastorage.googleapis.com/images.pricecharting.com/7bf36fb67d1c043c7990cdc5bb25e39f604dd312d8f400590de887427ba50268/1600.jpg" alt="Ejemplo carta mala"/>
+> <img height="480" src="https://cardotaku.com/cdn/shop/files/deck-card-1-5.png" alt="Ejemplo carta buena"/><img height="480" src="https://commondatastorage.googleapis.com/images.pricecharting.com/7bf36fb67d1c043c7990cdc5bb25e39f604dd312d8f400590de887427ba50268/1600.jpg" alt="Ejemplo carta mala"/>
+>
+> Sources: [Card Otaku](https://cardotaku.com/es/products/pokemon-card-game-clf-025-032?_pos=3&_sid=29fe0c4b6&_ss=r), [Price Charting](https://www.pricecharting.com/game/pokemon-japanese-vstar-universe/darkness-energy-257)
 
 #### Ataques especiales y cartas de boss
 
 Cada boss tiene un ataque único con efectos distintos.
 Cuando el jugador derrota al boss, este se convierte en una carta que aplica ese ataque.
 
-![Ejemplo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
+> ![Ejemplo de carta especial con una ilustración de un animal e iconos que indican su efecto](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
+>
+> Source: TODO: Add source
 
 #### Reinicio de tablero
 
 Una vez el jugador haya hecho al menos tres parejas, podrá reiniciar el tablero de cartas.
 
-<img height="480" src="https://images.wikidexcdn.net/mwuploads/wikidex/thumb/b/bc/latest/20190730221013/Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png/640px-Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png" alt="Ejemplo carta buena"/>
-
+> <img height="480" src="https://images.wikidexcdn.net/mwuploads/wikidex/thumb/b/bc/latest/20190730221013/Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png/640px-Sello_Reinicio_%28Mentes_Unidas_206_TCG%29.png" alt="Ejemplo carta reinicio"/>
+>
+> Source: [Wikidex](<https://www.wikidex.net/wiki/Sello_Reinicio_(TCG)>)
 
 ## Arte
 
@@ -152,13 +162,15 @@ Una vez el jugador haya hecho al menos tres parejas, podrá reiniciar el tablero
 
 La paleta centra como color de acento el rojo, y un negro y blanco no radical pero bastante llamativo, utilizando un beige para las cartas. La idea es tomar un estilo de fantasía oscura.
 
-![Lobo oscuro](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
+> ![Ilustración con contraste de negro y rojo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
+>
+> Source: TODO: Add source
 
 ### Interfaz
 
 Media pantalla se usará para pistas visuales y narrativa, mientras que la otra mitad es la que contendrá el tablero. La idea es llevar un estilo muy natural, no sobrecargando de elementos innecesarios la pantalla del jugador.
 
-![Lobo oscuro](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/garabato.png)
+![Garabato inicial de la interfaz](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/garabato.png)
 
 ## Audio
 
@@ -172,7 +184,7 @@ En otros casos, se utilizará sonido ambiental de bosque para mejorar la inversi
 
 Para crear un sentimiento inmersivo los efectos de sonido son clave, pero estos deben encajar en el contexto (un bosque), y los que no lo hagan, ser sutiles/pocos. Sin embargo, es importante incluir estos sonidos como feedback al jugador de su progreso.
 
-## Game Experience\*
+## Experiencia de juego \*
 
 ### UI\*
 
