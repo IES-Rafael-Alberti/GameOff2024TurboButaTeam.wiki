@@ -1,5 +1,7 @@
 <div align="center">
 
-![](https://64.media.tumblr.com/225b115314f0684ac8f91f77d183fe1e/1a7499e8ed08e8b1-92/s1280x1920/c761a164ec0db177171c608e28a180ef047a2215.pnj)
+[![Start Page Badge](https://img.shields.io/badge/Startpage-000000?logo=buffer&logoColor=fff&style=for-the-badge)](https://turbobutateam.start.page)
+[![GitHub Pages Badge](https://img.shields.io/badge/GitHub_Pages-000000?logo=github&logoColor=fff&style=for-the-badge)](https://ies-rafael-alberti.github.io/GameOff2024TurboButaTeam/)
+[![Itch.io Badge](https://img.shields.io/badge/Itch.io-000000?logo=itch.io&logoColor=fff&style=for-the-badge)](https://turbobutateam.itch.io/extinct-spirit)
 
 </div>

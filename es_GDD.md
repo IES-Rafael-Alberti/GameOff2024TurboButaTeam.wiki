@@ -1,13 +1,14 @@
 <h1 align="center">Extinct Spirit</h1>
 
 <div align="center">
-  <p> GAME DESIGN DOCUMENT </p>
-  <sub>  Por TurboButa Team</sub>
+  <p>GAME DESIGN DOCUMENT</p>
+  <sub>Por TurboButa Team</sub>
 </div>
 
 ---
 
 - [Introducción](#introducción)
+  - [Resumen del juego](#resumen-del-juego)
   - [Inspiración](#inspiración)
     - [Inscryption](#inscryption)
     - [Undertale](#undertale)
@@ -43,18 +44,25 @@
 
 ## Introducción
 
-Resumen del juego
+### Resumen del juego
+
 Juego de memoria sobre salvar animales en peligro de extinción usando su espíritu contra criaturas hechizadas.
 
 ### Inspiración
 
 #### Inscryption
 
+
+
 Inscryption dibuja esa idea principal de un juego de cartas que no es terrorífico en sí, pero genera cierta tensión al jugador. También, las cartas con animales que tienen habilidades bastante similares.
+
+![Inscryption Gameplay](https://platform.polygon.com/wp-content/uploads/sites/2/2024/10/inscryption.jpg)
 
 #### Undertale
 
 El concepto que cogemos de Undertale es básicamente el de ocupar media pantalla sólo para el factor narrativo de estar viendo al boss pelear con nosotros y dialogar con él.
+
+![Undertale Gameplay](https://www.rpg-o-mania.com/layout/covfefe/battlesystems/semi-action/undertale.png)
 
 ### Experiencia de jugador
 
@@ -97,6 +105,8 @@ TODO: Añadir imagenes
 #### Parejas
 
 Para poder tomar una acción, dos cartas iguales deben ser escogidas. Si se escogen dos cartas sin ser pareja, se pierde el turno.
+
+![Ejemplo de cartas](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.gif)
 
 #### Barras de vida
 
