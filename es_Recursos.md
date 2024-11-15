@@ -1,74 +1,64 @@
+<h1 align="center">Animales</h1>
 
-# Animales
+<details>
+  <summary>Tabla de contenidos</summary>
 
-## Pangolín ?
+- [Evaluación del estado de conservación de los animales](#evaluación-del-estado-de-conservación-de-los-animales)
+- [Grulla](#grulla)
+- [Panda rojo](#panda-rojo)
+- [Pangolín](#pangolín)
+- [Tortuga lora](#tortuga-lora)
+- [Mofeta moteada oriental](#mofeta-moteada-oriental)
+- [Pulpo casper](#pulpo-casper)
+- [Rata canguro](#rata-canguro)
 
-<img align="right" height="80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pangolin_monitoring_at_working_with_wildlife.jpg/640px-Pangolin_monitoring_at_working_with_wildlife.jpg" alt=""  />
+</details>
 
-- [Más información](https://www.worldwildlife.org/descubre-wwf/historias/pangolin)
-- [Adopta un pangolín](https://gifts.worldwildlife.org/gift-center/gifts/Species-Adoptions/Pangolin)
+## Evaluación del estado de conservación de los animales
 
----
+[Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/)
 
-## Buey ?
+## Grulla
 
-<img align="right" height="80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pangolin_monitoring_at_working_with_wildlife.jpg/640px-Pangolin_monitoring_at_working_with_wildlife.jpg" alt="javascript logo"  />
+![Grulla común](https://wir.iucnredlist.org/117545940.jpg)
 
-- Más información
-- Recursos
+Varias especies de grullas están en peligro de extinción. Algunas de ellas son:
 
----
+| Especie                    | Estado de conservación |
+| -------------------------- | ---------------------- |
+| Grulla coronada cuelligrís | En peligro             |
+| Grulla trompetera          | En peligro             |
+| Grulla monje               | Vulnerable             |
+| Grulla cuellinegra         | Vulnerable             |
+| Grulla sarus               | Vulnerable             |
 
-## Cobra ?
+- [Familia de las grullas en Wikipedia](https://es.wikipedia.org/wiki/Gruidae)
+- [Familia de las grullas en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/search/grid?taxonomies=22672997&searchType=species)
 
-<img align="right" height="80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pangolin_monitoring_at_working_with_wildlife.jpg/640px-Pangolin_monitoring_at_working_with_wildlife.jpg" alt="javascript logo"  />
+## Panda rojo
 
-- Más información
-- Recursos
+![Panda rojo](https://wir.iucnredlist.org/686712349.jpg)
 
----
+Los pandas rojos están en peligro de extinción.
 
-## Grulla ?
+- [Panda rojo en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/panda-rojo)
+- [Panda rojo en Wikipedia](https://es.wikipedia.org/wiki/Ailurus_fulgens)
+- [Panda rojo en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/714/110023718)
 
-<img align="right" height="80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pangolin_monitoring_at_working_with_wildlife.jpg/640px-Pangolin_monitoring_at_working_with_wildlife.jpg" alt="javascript logo"  />
+## Pangolín
 
-- Más información
-- Recursos
+- [Pangolín en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/pangolin)
+- [Familia de los pangolines en Wikipedia](https://es.wikipedia.org/wiki/Manis)
 
----
+## Tortuga lora
 
 ## Mofeta moteada oriental
 
-<img align="right" height="80" src="https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg" alt="A spotted skunk showing its unusual handstand posture. Photo by Shutterstock"  />
+- [Learn more](https://animalia.bio/es/eastern-spotted-skunk)
+- Resources
 
-- [Más información](https://animalia.bio/es/eastern-spotted-skunk)
-- Recursos
+![A spotted skunk showing its unusual handstand posture. Photo by Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 
----
+## Pulpo casper
 
-## Ajolote
-
-<img align="right" height="80" src="https://s3.animalia.bio/animals/photos/full/original/1440px-axolotl2jpg.webp" alt="Ajolote en un acuario"  />
-
-- Más información
-- Recursos
-
----
-
-## Lince ibérico
-
-<img align="right" height="80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pangolin_monitoring_at_working_with_wildlife.jpg/640px-Pangolin_monitoring_at_working_with_wildlife.jpg" alt="javascript logo"  />
-
-- Más información
-- Recursos
-
----
-
-## Gerbo de cuatro dedos
-
-<img align="right" height="80" src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Pangolin_monitoring_at_working_with_wildlife.jpg/640px-Pangolin_monitoring_at_working_with_wildlife.jpg" alt="javascript logo"  />
-
-- Más información
-- Recursos
-
----
+## Rata canguro
