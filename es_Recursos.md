@@ -1,64 +1,43 @@
-<h1 align="center">Animales</h1>
+<h1 align="center">Recursos</h1>
+
+Recursos externos utilizados en el proyecto con sus respectivas licencias.
 
 <details>
-  <summary>Tabla de contenidos</summary>
+  <summary>Tabla de contenido</summary>
 
-- [Evaluación del estado de conservación de los animales](#evaluación-del-estado-de-conservación-de-los-animales)
-- [Grulla](#grulla)
-- [Panda rojo](#panda-rojo)
-- [Pangolín](#pangolín)
-- [Tortuga lora](#tortuga-lora)
-- [Mofeta moteada oriental](#mofeta-moteada-oriental)
-- [Pulpo casper](#pulpo-casper)
-- [Rata canguro](#rata-canguro)
+- [Tipos de letra](#tipos-de-letra)
+- [Imágenes](#imágenes)
+- [Sonido](#sonido)
 
 </details>
 
-## Evaluación del estado de conservación de los animales
+## Tipos de letra
 
-[Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/)
+| Enlace                                                            |               Licencia               |
+| ----------------------------------------------------------------- | :----------------------------------: |
+| [Colorfiction Messy](https://colorfiction.itch.io/handdrawnfonts) | [![SIL-OFL][SIL-OFL-image]][SIL-OFL] |
 
-## Grulla
+## Imágenes
 
-![Grulla común](https://wir.iucnredlist.org/117545940.jpg)
+| Enlace                                       |            Licencia            |
+| -------------------------------------------- | :----------------------------: |
+| [Godot logo](https://godotengine.org/press/) | [![cc-by][cc-by-image]][cc-by] |
+| assets/shadersTextures/2773-v7.jpg           |                                |
+| assets/logo/output-onlinepngtools.png        |                                |
+| assets/shadersTextures/burnNoise.png         |                                |
 
-Varias especies de grullas están en peligro de extinción. Algunas de ellas son:
+## Sonido
 
-| Especie                    | Estado de conservación |
-| -------------------------- | ---------------------- |
-| Grulla coronada cuelligrís | En peligro             |
-| Grulla trompetera          | En peligro             |
-| Grulla monje               | Vulnerable             |
-| Grulla cuellinegra         | Vulnerable             |
-| Grulla sarus               | Vulnerable             |
+| Enlace                                                                                             |            Licencia            |
+| -------------------------------------------------------------------------------------------------- | :----------------------------: |
+| Forest Scary from Sounds of Nature Forests by [Monument Studios](https://www.monumentstudios.net/) | [![cc-by][cc-by-image]][cc-by] |
+| assets/sound/music/dark_forest.ogg                                                                 |                                |
+| Charm from Magic Spells by [Monument Studios](https://www.monumentstudios.net/)                    | [![cc-by][cc-by-image]][cc-by] |
+| assets/sound/sfx/GettingHit.mp3                                                                    |                                |
+| assets/sound/sfx/PairFound.mp3                                                                     |                                |
+| assets/sound/sfx/cardFlip.wav                                                                      |                                |
 
-- [Familia de las grullas en Wikipedia](https://es.wikipedia.org/wiki/Gruidae)
-- [Familia de las grullas en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/search/grid?taxonomies=22672997&searchType=species)
-
-## Panda rojo
-
-![Panda rojo](https://wir.iucnredlist.org/686712349.jpg)
-
-Los pandas rojos están en peligro de extinción.
-
-- [Panda rojo en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/panda-rojo)
-- [Panda rojo en Wikipedia](https://es.wikipedia.org/wiki/Ailurus_fulgens)
-- [Panda rojo en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/714/110023718)
-
-## Pangolín
-
-- [Pangolín en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/pangolin)
-- [Familia de los pangolines en Wikipedia](https://es.wikipedia.org/wiki/Manis)
-
-## Tortuga lora
-
-## Mofeta moteada oriental
-
-- [Learn more](https://animalia.bio/es/eastern-spotted-skunk)
-- Resources
-
-![A spotted skunk showing its unusual handstand posture. Photo by Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
-
-## Pulpo casper
-
-## Rata canguro
+[cc-by]: https://creativecommons.org/licenses/by/4.0/
+[cc-by-image]: https://licensebuttons.net/l/by/4.0/88x31.png
+[SIL-OFL]: https://openfontlicense.org/
+[SIL-OFL-image]: https://openfontlicense.org/images/OFL23-Bluef32alt.png

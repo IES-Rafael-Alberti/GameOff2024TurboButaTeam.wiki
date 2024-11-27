@@ -1,64 +1,44 @@
-<h1 align="center">Animals</h1>
+<h1 align="center">Resources</h1>
+
+External resources used in the project with their respective licenses.
 
 <details>
-  <summary>Table of contest</summary>
+  <summary>Table of contents</summary>
 
-- [Animals conservation status assessment](#animals-conservation-status-assessment)
-- [Crane](#crane)
-- [Red panda](#red-panda)
-- [Pangolin](#pangolin)
-- [Tortuga lora](#tortuga-lora)
-- [Eastern spotted skunk](#eastern-spotted-skunk)
-- [Pulpo casper](#pulpo-casper)
-- [Rata canguro](#rata-canguro)
+- [Fonts](#fonts)
+- [Images](#images)
+- [Sounds](#sounds)
 
 </details>
- 
-## Animals conservation status assessment
 
-[The International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org)
+## Fonts
 
-## Crane
+| Link                                                            |               License               |
+| ----------------------------------------------------------------- | :----------------------------------: |
+| [Colorfiction Messy](https://colorfiction.itch.io/handdrawnfonts) | [![SIL-OFL][SIL-OFL-image]][SIL-OFL] |
 
-![Common crane](https://wir.iucnredlist.org/117545940.jpg)
+## Images
 
-Some crane species are endangered. Some of them are:
+| Link                                       |            License            |
+| -------------------------------------------- | :----------------------------: |
+| [Godot logo](https://godotengine.org/press/) | [![cc-by][cc-by-image]][cc-by] |
+| assets/shadersTextures/2773-v7.jpg           |                                |
+| assets/logo/output-onlinepngtools.png        |                                |
+| assets/shadersTextures/burnNoise.png         |                                |
 
-| Species            | Conservation status |
-| ------------------ | ------------------- |
-| Grey crowned crane | Endangered          |
-| Whooping crane     | Endangered          |
-| Hooded crane       | Vulnerable          |
-| Black-necked crane | Vulnerable          |
-| Sarus crane        | Vulnerable          |
+## Sounds
 
-- [Crane family on Wikipedia](<https://en.wikipedia.org/wiki/Crane_(bird)>)
-- [Crane family on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/search/grid?taxonomies=22672997&searchType=species)
+| Link                                                                                             |            License            |
+| -------------------------------------------------------------------------------------------------- | :----------------------------: |
+| Forest Scary from Sounds of Nature Forests by [Monument Studios](https://www.monumentstudios.net/) | [![cc-by][cc-by-image]][cc-by] |
+| assets/sound/music/dark_forest.ogg                                                                 |                                |
+| Charm from Magic Spells by [Monument Studios](https://www.monumentstudios.net/)                    | [![cc-by][cc-by-image]][cc-by] |
+| assets/sound/sfx/GettingHit.mp3                                                                    |                                |
+| assets/sound/sfx/PairFound.mp3                                                                     |                                |
+|assets/sound/sfx/cardFlip.wav                                                                       |                                |
 
-## Red panda
 
-![Red panda](https://wir.iucnredlist.org/686712349.jpg)
-
-Red pandas are endangered.
-
-- [Red panda on worldwildlife.org](https://www.worldwildlife.org/species/red-panda)
-- [Red panda on Wikipedia](https://en.wikipedia.org/wiki/Red_panda)
-- [Red panda on The International Union for Conservation of Nature Red List of Threatened Species ](https://www.iucnredlist.org/species/714/110023718)
-
-## Pangolin
-
-- [Pangolin on worldwildlife.org](https://www.worldwildlife.org/species/pangolin)
-- [Pangolin family on Wikipedia](https://es.wikipedia.org/wiki/Manis)
-
-## Tortuga lora
-
-## Eastern spotted skunk
-
-- [Learn more](https://animalia.bio/es/eastern-spotted-skunk)
-- Resources
-
-![A spotted skunk showing its unusual handstand posture. Photo by Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
-
-## Pulpo casper
-
-## Rata canguro
+[cc-by]: https://creativecommons.org/licenses/by/4.0/
+[cc-by-image]: https://licensebuttons.net/l/by/4.0/88x31.png
+[SIL-OFL]: https://openfontlicense.org/
+[SIL-OFL-image]: https://openfontlicense.org/images/OFL23-Bluef32alt.png
