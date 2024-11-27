@@ -1,5 +1,7 @@
 <h1 align="center">Animales</h1>
 
+---
+
 <details>
   <summary>Tabla de contenidos</summary>
 
@@ -7,16 +9,30 @@
 - [Grulla](#grulla)
 - [Panda rojo](#panda-rojo)
 - [Mofeta moteada oriental](#mofeta-moteada-oriental)
-- [Rata canguro](#rata-canguro)
+- [Rata canguro / Jerbo de cuatro dedos](#rata-canguro--jerbo-de-cuatro-dedos)
 - [Pangolín](#pangolín)
+- [Lince ibérico](#lince-ibérico)
+- [Tortuga Lora](#tortuga-lora)
 
 </details>
+
+---
 
 ## Evaluación del estado de conservación de los animales
 
 [Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/)
 
 ## Grulla
+
+Localización: En el este de Rusia, en la cuenca del Río Amur, y en China, Japón y otras partes del sudeste asiático.
+
+Estado de conservación (año): En grave peligro de extinción según la IUCN.
+
+Breve descripción: Estas grullas tienen el plumaje de color blanco brillante, con el cuello y las alas negras en el caso de los machos, y más bien grisáceas, en el de las hembras. En la cabeza tienen una coronilla desnuda de color rojo vivo, que pueden hinchar para indicar su estado de ánimo.
+
+Fun fact: Cuando el líder se cansa, se traslada al final de la formación mientras otra asume la delantera. Las aves que van detrás graznan (producen un sonido propio de ellos) para alentar a las que están delante para mantener la velocidad.
+
+---
 
 Varias especies de grullas están en peligro de extinción. Algunas de ellas son:
 
@@ -31,19 +47,38 @@ Varias especies de grullas están en peligro de extinción. Algunas de ellas son
 - [Familia de las grullas en Wikipedia](https://es.wikipedia.org/wiki/Gruidae)
 - [Familia de las grullas en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/search/grid?taxonomies=22672997&searchType=species)
 
-![Grulla común](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/gruia.jpeg)
+![Grulla común](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/gruia.jpg)
 
 ## Panda rojo
 
-Los pandas rojos están en peligro de extinción.
+Localización: habita climas templados, en las montañas de Nepal y del norte de Birmania, así como de algunas regiones del centro de China
+
+Estado de conservación : En peligro de extinción según la Lista Roja de la UICN desde 2015
+
+Breve descripción: Mamífero pequeño de pelaje rojizo y cola anillada. Es principalmente arbóreo y solitario, alimentándose de bambú, frutas e insectos.
+
+Fun fact: Estos adorables animales son grandes unos dormilones!!
+Los pandas rojos suelen pasarse el día dormitando en las copas de los árboles y volverse activos al atardecer, que es cuando se afana en buscar más comida. Podría parecer que el panda rojo es un animal perezoso, pero lo que sucede es que no puede digerir la celulosa, y al estar su dieta constituida en gran parte por hojas y brotes de bambú, su adaptación pasa por tener un metabolismo lento.
+
+---
 
 - [Panda rojo en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/panda-rojo)
 - [Panda rojo en Wikipedia](https://es.wikipedia.org/wiki/Ailurus_fulgens)
 - [Panda rojo en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/714/110023718)
 
-![Panda rojo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/pandarojo.jpeg)
+![Panda rojo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/pandarojo.jpg)
 
 ## Mofeta moteada oriental
+
+Localización: Se encuentra en Belice, Costa Rica, El Salvador, Guatemala, Honduras, México, y Nicaragua.
+
+Estado de conservación (año): Se encuentra en la lista roja de la UICN, pero su número hoy en día es decreciente.
+
+Breve descripción: Pequeña mofeta con manchas blancas en lugar de rayas. Se caracteriza por su capacidad para rociar un líquido con un olor extremadamente fuerte.
+
+Fun fact: La Mofeta levanta las patas traseras y eleva la cola, apoyándose en las patas delanteras: es su manera de advertir lo que va a hacer, un gesto que acompaña de un sonido agudo de alerta. Este mamífero emite un líquido que puede causar ceguera puntual
+
+---
 
 La mofeta moteada oriental es un animal que se encuentra en situación de vulnerabilidad de extinción.
 
@@ -51,7 +86,17 @@ La mofeta moteada oriental es un animal que se encuentra en situación de vulner
 
 ![Mofeta moteada oriental haciendo el pino. Foto por Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 
-## Rata canguro
+## Rata canguro / Jerbo de cuatro dedos
+
+Localización: Vive en las marismas salinas cercanas a las costas y desiertos (Egipto y Libia) arcillosos y secos.
+
+Estado de conservación (año): En peligro de extinción por la UICN en 2008.
+
+Breve descripción: Es un pequeño roedor desértico de largas patas traseras, adaptado para saltar y sobrevivir en climas áridos.
+
+Fun fact: El jerbo de cuatro dedos tiene la increíble habilidad de realizar saltos de hasta 3 metros de distancia en una sola zancada, gracias a sus potentes patas traseras. Este rasgo no solo le permite moverse rápidamente en terrenos arenosos, sino que también es su principal estrategia para escapar de depredadores. Además, su cola larga y delgada actúa como un contrapeso, ayudándolo a mantener el equilibrio mientras está en el aire o al realizar maniobras rápidas en su hábitat desértico.
+
+---
 
 Varias especies de ratas canguro están en peligro de extinción. Algunas de ellas son:
 
@@ -70,5 +115,35 @@ Varias especies de ratas canguro están en peligro de extinción. Algunas de ell
 
 ## Pangolín
 
+Localización: Su hábitat se da en los bushlands, los bosques del centro de África y las sabanas, y el pangolín asiático habita entre Borneo hasta Pakistán.
+
+Estado de conservación (año): En peligro Crítico de extinción entre el año 2010 y 2015
+
+Breve descripción: El pangolín es un animal mamífero, solitario y de hábitos nocturnos. Cuando percibe una amenaza cubre la cabeza con sus patas delanteras, dejando ver únicamente su armadura de escamas.
+
+Fun fact: A parte de ser la aparente causa del coronavirus. Su nombre "pangolín" se deriva de la palabra malaya "pengguling", que se traduce vagamente como "algo que se enrolla", ¡y de hecho lo hacen! Para defenderse cuando se sienten amenazados, los pequeños mamíferos se enrollan en una bola, al igual que los erizos y los armadillos.
+
+---
+
 - [Pangolín en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/pangolin)
 - [Familia de los pangolines en Wikipedia](https://es.wikipedia.org/wiki/Manis)
+
+## Lince ibérico
+
+Localización: España y Portugal (bosques mediterráneos). Su hábitat típico es el monte mediterráneo, en altitudes comprendidas entre 400 y 1.300 m. salvo en la región de Doñana, donde vive al nivel del mar.
+
+Estado de conservación (año): En peligro de extinción desde 1986, pero desde junio de 2024 ha pasado de “en peligro de extinción” a “vulnerable” en la Lista Roja de la IUCN
+
+Breve descripción: Es uno de los felinos más amenazados del mundo. Tiene un pelaje moteado y orejas con pinceles negros característicos. Se alimenta principalmente de conejos.
+
+Fun fact: Cada lince tiene un patrón único de manchas, como si fuera una huella digital y además una de las características más reconocibles del lince ibérico es su vista. Este felino se vale de ella para cazar y es que puede reconocer a un roedor a más de 75 metros de distancia, a un conejo a 300 metros y a un cervatillo a casi 500 metros.
+
+## Tortuga Lora
+
+Localización: principalmente en la zona oeste del océano Atlántico del Norte y la gran mayoría de los adultos ocurren dentro del Golfo de México
+
+Estado de conservación (año): La UICN la clasifica como una especie en Peligro Critico de Extinción.
+
+Breve descripción: La tortuga lora, cotorra, bastarda o también llamada golfina, es una hermosa especie visiblemente diferente al resto de las tortugas marinas
+
+Fun fact: El sexo de las crías de las tortugas depende de la temperatura de la arena donde se ponen los huevos. El cambio climático puede provocar un aumento de las temperaturas. Temperaturas más altas podrían provocar que la arena se caliente, lo cual llevaría a un aumento de la proporción de crías hembra.

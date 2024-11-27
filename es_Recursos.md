@@ -2,6 +2,8 @@
 
 Recursos externos utilizados en el proyecto con sus respectivas licencias.
 
+---
+
 <details>
   <summary>Tabla de contenido</summary>
 
@@ -10,6 +12,8 @@ Recursos externos utilizados en el proyecto con sus respectivas licencias.
 - [Sonido](#sonido)
 
 </details>
+
+---
 
 ## Tipos de letra
 

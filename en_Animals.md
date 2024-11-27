@@ -1,5 +1,7 @@
 <h1 align="center">Animals</h1>
 
+---
+
 <details>
   <summary>Table of contents</summary>
 
@@ -9,14 +11,29 @@
 - [Eastern spotted skunk](#eastern-spotted-skunk)
 - [Kangaroo rat](#kangaroo-rat)
 - [Pangolin](#pangolin)
+- [Iberian Lynx](#iberian-lynx)
+- [Olive Ridley Turtle](#olive-ridley-turtle)
 
 </details>
  
+---
+
 ## Animals conservation status assessment
 
 [The International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org)
 
 ## Crane
+
+Red-crested Crane
+Location: Eastern Russia, in the Amur River basin, and in China, Japan and other parts of Southeast Asia.
+
+Conservation status (year): Critically endangered according to the IUCN.
+
+Brief description: These cranes have bright white plumage, with black neck and wings in the case of males, and rather greyish in the case of females. They have a bright red bare crown on their heads, which they may puff up to indicate their mood.
+
+Fun fact: When the leader gets tired, it moves to the back of the formation while another bird takes the lead. The birds behind squawk (produce a sound peculiar to them) to encourage those in front to maintain speed.
+
+---
 
 Some crane species are endangered. Some of them are:
 
@@ -31,9 +48,17 @@ Some crane species are endangered. Some of them are:
 - [Crane family on Wikipedia](<https://en.wikipedia.org/wiki/Crane_(bird)>)
 - [Crane family on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/search/grid?taxonomies=22672997&searchType=species)
 
-![Crane](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/gruia.jpeg)
+![Crane](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/gruia.jpg)
 
 ## Red panda
+
+Location: Inhabits temperate climates, in the mountains of Nepal and northern Burma, as well as some regions of central China.
+Conservation status: Endangered according to the IUCN Red List since 2015.
+Brief description: Small mammal with reddish fur and a ringed tail. It is mainly arboreal and solitary, feeding on bamboo, fruits and insects.
+Fun fact: These adorable animals are great sleepers!
+Red pandas tend to spend the day dozing in the treetops and become active in the evening, when they forage for more food. It might seem that the red panda is a lazy animal, but it is because it cannot digest cellulose, and as its diet is largely made up of bamboo leaves and shoots, it has a slow metabolism to adapt.
+
+---
 
 Red pandas are endangered.
 
@@ -41,9 +66,19 @@ Red pandas are endangered.
 - [Red panda on Wikipedia](https://en.wikipedia.org/wiki/Red_panda)
 - [Red panda on The International Union for Conservation of Nature Red List of Threatened Species ](https://www.iucnredlist.org/species/714/110023718)
 
-![Red panda](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/pandarojo.jpeg)
+![Red panda](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/pandarojo.jpg)
 
 ## Eastern spotted skunk
+
+Location: Found in Belize, Costa Rica, El Salvador, Guatemala, Honduras, Mexico, and Nicaragua.
+
+Conservation status (year): It is on the IUCN red list, but its numbers are now declining.
+
+Brief description: Small skunk with white spots instead of stripes. It is characterised by its ability to spray a liquid with an extremely strong odour.
+
+Fun fact: The skunk lifts its hind legs and raises its tail, resting on its front legs: this is its way of warning what it is about to do, a gesture accompanied by a high-pitched warning sound. This mammal emits a liquid that can cause occasional blindness
+
+---
 
 The eastern spotted skunk is an animal that is in a vulnerable situation of extinction.
 
@@ -52,6 +87,16 @@ The eastern spotted skunk is an animal that is in a vulnerable situation of exti
 ![A spotted skunk showing its unusual handstand posture. Photo by Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 
 ## Kangaroo rat
+
+Location: Lives in coastal salt marshes and dry, clayey deserts (Egypt and Libya).
+
+Conservation status (year): Endangered by the IUCN in 2008.
+
+Brief description: A small desert rodent with long hind legs, adapted to jump and survive in arid climates.
+
+Fun fact: The four-toed gerbil has the incredible ability to leap up to 3 metres in a single stride, thanks to its powerful hind legs. This trait not only allows it to move quickly over sandy terrain, but is also its main strategy for escaping predators. In addition, its long, thin tail acts as a counterweight, helping it to maintain balance while in the air or when performing quick manoeuvres in its desert habitat.
+
+---
 
 Several species of kangaroo rats are endangered. Some of them are:
 
@@ -70,5 +115,35 @@ Several species of kangaroo rats are endangered. Some of them are:
 
 ## Pangolin
 
+Location: Its habitat is in the bushlands, central African forests and savannahs, and the Asian pangolin ranges from Borneo to Pakistan.
+
+Conservation status (year): Critically endangered between 2010 and 2015.
+
+Brief description: The pangolin is a solitary, nocturnal mammal. When it perceives a threat it covers its head with its front legs, revealing only its armour of scales...
+
+Fun fact: Apart from being the apparent cause of the coronavirus. Their name ‘pangolin’ is derived from the Malay word ‘pengguling’, which loosely translates as ‘something that rolls up’, and indeed they do! To defend themselves when they feel threatened, the small mammals roll themselves into a ball, just like hedgehogs and armadillos.
+
+---
+
 - [Pangolin on worldwildlife.org](https://www.worldwildlife.org/species/pangolin)
 - [Pangolin family on Wikipedia](https://es.wikipedia.org/wiki/Manis)
+
+## Iberian Lynx
+
+Location: Spain and Portugal (Mediterranean forests). Its typical habitat is the Mediterranean scrubland, at altitudes between 400 and 1,300 m. except in the Doñana region, where it lives at sea level.
+
+Conservation status (year): Endangered since 1986, but since June 2024 it has been downgraded from ‘endangered’ to ‘vulnerable’ on the IUCN Red List.
+
+Brief description: One of the world's most endangered felines. It has a mottled coat and distinctive black brush ears. It feeds mainly on rabbits.
+
+Fun fact: Each lynx has a unique pattern of spots, like a fingerprint, and one of the most recognisable characteristics of the Iberian lynx is its eyesight. It can recognise a rodent at a distance of more than 75 metres, a rabbit at 300 metres and a fawn at almost 500 metres.
+
+## Olive Ridley Turtle
+
+Location: Primarily in the western North Atlantic Ocean, with the vast majority of adults occurring within the Gulf of Mexico.
+
+Conservation status (year): IUCN classifies as Critically Endangered.
+
+Brief description: The olive ridley or obastard is a beautiful species visibly different from other sea turtles.
+
+Fun fact: The sex of turtle hatchlings depends on the temperature of the sand where the eggs are laid. Climate change may cause temperatures to rise. Higher temperatures could cause the sand to warm up, leading to an increase in the proportion of female hatchlings

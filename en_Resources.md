@@ -2,6 +2,8 @@
 
 External resources used in the project with their respective licenses.
 
+---
+
 <details>
   <summary>Table of contents</summary>
 
@@ -10,6 +12,8 @@ External resources used in the project with their respective licenses.
 - [Sounds](#sounds)
 
 </details>
+
+---
 
 ## Fonts
 
