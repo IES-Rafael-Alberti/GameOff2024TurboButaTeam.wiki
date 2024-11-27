@@ -37,8 +37,8 @@
 - [Audio](#audio)
   - [Music](#music)
   - [SFX](#sfx)
-- [Game Experience\*](#game-experience)
-  - [UI\*](#ui)
+- [Game Experience](#game-experience)
+  - [UI](#ui)
   - [Controles](#controles)
   - [Mouse](#mouse)
   - [Controller](#controller)
@@ -148,7 +148,7 @@ When the player defeats a boss, this one will become a card that will apply this
 
 > ![Example of a special card with an ilustration of an animal and icons indicating the effects](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
 >
-> Source: #TODO: Add source
+> Source: [RauloSpaasp on Reddit](https://www.reddit.com/r/inscryption/comments/tb23hq/the_silent_lynx_part_17/)
 
 #### Board reset
 
@@ -162,11 +162,18 @@ Once the player has made at leat three pairs, the board will be able to be reset
 
 ### Theme
 
-The palette centers red as the main accent color, and a non-radical black and white, using beige for the cards. The idea is to pick up a dark fantasy style.
+The palette centers red as the main accent color, and a non-radical black and white, using beige for the cards.
+
+<!-- Exported from Coolors.co - https://coolors.co/090909-ae2422-f2e2c7-ffffff -->
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 500 250" xml:space="preserve"><rect fill="#090909" x="0" y="0" width="125" height="220"/>,<rect fill="#ae2422" x="125" y="0" width="125" height="220"/>,<rect fill="#f2e2c7" x="250" y="0" width="125" height="220"/>,<rect fill="#ffffff" x="375" y="0" width="125" height="220"/><text x="10" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" fill="#ae2422">Exported from Coolors.co</text><text x="490" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" text-anchor="end" fill="#ae2422"> https://coolors.co/090909-ae2422-f2e2c7-ffffff</text>
+</svg>
+
+The idea is to pick up a dark fantasy style.
 
 > ![Black and red contrast illustration](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
 >
-> Source: #TODO: Add source
+> Source: [Stand Still Stand Silent Comic by Minna Sundberg](https://www.sssscomic.com/comic2.php?page=258)
 
 ### Interface
 
@@ -187,11 +194,11 @@ Meanwhile, forest ambient sound will be used to further create immersion.
 To immerse the player even more, SFX are key, but these must fit on the context (forest), and the ones not on it must be subtle and/or few.
 However, it’s important to include these sounds as feedback for the player of their progress.
 
-## Game Experience\*
+## Game Experience
 
-#TODO: Add game experience
+### UI
 
-### UI\*
+The user interface will be divided into two parts, one for the board and the battlelog, and the other for the enemy, the narrative and the health bars. The idea is for the player to see the boss while fighting.
 
 ### Controles
 

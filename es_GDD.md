@@ -37,8 +37,8 @@
 - [Audio](#audio)
   - [Música](#música)
   - [Efectos de sonido](#efectos-de-sonido)
-- [Experiencia de juego \*](#experiencia-de-juego-)
-  - [UI\*](#ui)
+- [Experiencia de juego](#experiencia-de-juego)
+  - [UI](#ui)
   - [Controles](#controles)
     - [Ratón](#ratón)
     - [Mando](#mando)
@@ -146,7 +146,7 @@ Cuando el jugador derrota al boss, este se convierte en una carta que aplica ese
 
 > ![Ejemplo de carta especial con una ilustración de un animal e iconos que indican su efecto](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/cartas.png)
 >
-> Source: #TODO: Add source
+> Source: [RauloSpaasp en Reddit](https://www.reddit.com/r/inscryption/comments/tb23hq/the_silent_lynx_part_17/)
 
 #### Reinicio de tablero
 
@@ -160,17 +160,24 @@ Una vez el jugador haya hecho al menos tres parejas, podrá reiniciar el tablero
 
 ### Temática
 
-La paleta centra como color de acento el rojo, y un negro y blanco no radical pero bastante llamativo, utilizando un beige para las cartas. La idea es tomar un estilo de fantasía oscura.
+La paleta centra como color de acento el rojo, y un negro y blanco no radical pero bastante llamativo, utilizando un beige para las cartas.
+
+<!-- Exported from Coolors.co - https://coolors.co/090909-ae2422-f2e2c7-ffffff -->
+
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 500 250" xml:space="preserve"><rect fill="#090909" x="0" y="0" width="125" height="220"/>,<rect fill="#ae2422" x="125" y="0" width="125" height="220"/>,<rect fill="#f2e2c7" x="250" y="0" width="125" height="220"/>,<rect fill="#ffffff" x="375" y="0" width="125" height="220"/><text x="10" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" fill="#ae2422">Exported from Coolors.co</text><text x="490" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" text-anchor="end" fill="#ae2422"> https://coolors.co/090909-ae2422-f2e2c7-ffffff </text>
+</svg>
+
+La idea es tomar un estilo de fantasía oscura.
 
 > ![Ilustración con contraste de negro y rojo](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/page.jpeg)
 >
-> Source: #TODO: Add source
+> Source: [Stand Still Stand Silent Comic por Minna Sundberg](https://www.sssscomic.com/comic2.php?page=258)
 
 ### Interfaz
 
 Media pantalla se usará para pistas visuales y narrativa, mientras que la otra mitad es la que contendrá el tablero. La idea es llevar un estilo muy natural, no sobrecargando de elementos innecesarios la pantalla del jugador.
 
-![Garabato inicial de la interfaz](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/garabato.png)
+![Boceto inicial de la interfaz](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/garabato.png)
 
 ## Audio
 
@@ -184,11 +191,11 @@ En otros casos, se utilizará sonido ambiental de bosque para mejorar la inversi
 
 Para crear un sentimiento inmersivo los efectos de sonido son clave, pero estos deben encajar en el contexto (un bosque), y los que no lo hagan, ser sutiles/pocos. Sin embargo, es importante incluir estos sonidos como feedback al jugador de su progreso.
 
-## Experiencia de juego \*
+## Experiencia de juego
 
-#TODO: Añadir experiencia de juego
+### UI
 
-### UI\*
+La interfaz de usuario se dividirá en dos partes, una para el tablero y el battlelog, y otra para el enemigo, la narrativa y las barras de vida. La idea es que el jugador vea al enemigo mientras lucha contra él.
 
 ### Controles
 
