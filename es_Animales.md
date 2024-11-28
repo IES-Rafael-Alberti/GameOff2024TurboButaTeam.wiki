@@ -39,6 +39,10 @@
   - [Descripción](#descripción-5)
   - [Curiosidad](#curiosidad-5)
 - [Tortuga Lora](#tortuga-lora)
+  - [Localización](#localización-6)
+  - [Estado de conservación](#estado-de-conservación-5)
+  - [Descripción](#descripción-6)
+  - [Curiosidad](#curiosidad-6)
 
 </details>
 
@@ -77,17 +81,17 @@ En el este de Rusia, en la cuenca del Río Amur, y en China, Japón y otras part
 
 #### Estado de conservación (año)
 
-2021 — Vulnerable (VU)
-2016 — En peligro (EN)
-2013 — En peligro (EN)
-2012 — En peligro (EN)
-2009 — En peligro (EN)
-2008 — En peligro (EN)
-2004 — En peligro (EN)
-2000 — En peligro (EN)
-1996 — Vulnerable (VU)
-1994 — Vulnerable (VU)
-1988 — Amenazado (T)
+- 2021 — Vulnerable (VU)
+- 2016 — En peligro (EN)
+- 2013 — En peligro (EN)
+- 2012 — En peligro (EN)
+- 2009 — En peligro (EN)
+- 2008 — En peligro (EN)
+- 2004 — En peligro (EN)
+- 2000 — En peligro (EN)
+- 1996 — Vulnerable (VU)
+- 1994 — Vulnerable (VU)
+- 1988 — Amenazado (T)
 
 #### Descripción
 
@@ -107,12 +111,12 @@ Habita climas templados, en las montañas de Nepal y del norte de Birmania, así
 
 En peligro de extinción según la Lista Roja de la UICN desde 2015
 
-2015 — En peligro (EN)
-2008 — Vulnerable (VU)
-1996 — En peligro (EN)
-1994 — Vulnerable (V)
-1990 — Información insuficiente (K)
-1988 — Información insuficiente (K)
+- 2015 — En peligro (EN)
+- 2008 — Vulnerable (VU)
+- 1996 — En peligro (EN)
+- 1994 — Vulnerable (V)
+- 1990 — Información insuficiente (K)
+- 1988 — Información insuficiente (K)
 
 ### Descripción
 
@@ -120,7 +124,7 @@ Mamífero pequeño de pelaje rojizo y cola anillada. Es principalmente arbóreo 
 
 ### Curiosidad
 
-¡¡Estos adorables animales son grandes unos dormilones!!
+¡¡Estos adorables animales son unos grandes dormilones!!
 Los pandas rojos suelen pasarse el día dormitando en las copas de los árboles y volverse activos al atardecer, que es cuando se afana en buscar más comida. Podría parecer que el panda rojo es un animal perezoso, pero lo que sucede es que no puede digerir la celulosa, y al estar su dieta constituida en gran parte por hojas y brotes de bambú, su adaptación pasa por tener un metabolismo lento.
 
 ---
@@ -141,9 +145,9 @@ Se encuentra en Canadá (sudeste de Manitoba y noroeste de Ontario), Estados Uni
 
 Vulnerable según la Lista Roja de la UICN desde 2015
 
-2015 — Vulnerable (VU)
-2008 — Bajo riesgo (LC)
-1996 — Bajo riesgo (LR/lc)
+- 2015 — Vulnerable (VU)
+- 2008 — Bajo riesgo (LC)
+- 1996 — Bajo riesgo (LR/lc)
 
 ### Descripción
 
@@ -169,15 +173,13 @@ Vive en las marismas salinas cercanas a las costas y desiertos (Egipto y Libia) 
 
 ### Estado de conservación
 
-Has been classified as Data Deficient since 2016. Before that, it was classified as Vulnerable in 2008.
-
 Ha sido clasificado en la categoría de datos insuficientes desde 2016. Antes de eso, fue clasificado como Vulnerable en 2008.
 
-2016 — Información Insuficiente (DD)
-2008 — Vulnerable (VU)
-2004 — Información Insuficiente (DD)
-1996 — En peligro (EN)
-1994 — Vulnerable (V)
+- 2016 — Información Insuficiente (DD)
+- 2008 — Vulnerable (VU)
+- 2004 — Información Insuficiente (DD)
+- 1996 — En peligro (EN)
+- 1994 — Vulnerable (V)
 
 ### Descripción
 
@@ -264,17 +266,17 @@ España y Portugal (bosques mediterráneos). Su hábitat típico es el monte med
 
 En peligro de extinción desde 1986, pero desde junio de 2024 ha pasado de “en peligro de extinción” a “vulnerable” en la Lista Roja de la IUCN
 
-2023 — Vulnerable (VU)
-2015 — En peligro (EN)
-2008 — En peligro crítico (CR)
-2006 — En peligro crítico (CR)
-2002 — En peligro crítico (CR) como Felis lynx pardina
-1996 — En peligro (EN) como Felis lynx pardina
-1994 — En peligro (E) como Felis lynx pardina
-1990 — En peligro (E) como Felis pardina
-1988 — En peligro (E) como Felis pardina
-1986 — En peligro (E) como Felis pardina
-1965 — "Very rare and believed to be decreasing in numbers" como Felis lynx pardina
+- 2023 — Vulnerable (VU)
+- 2015 — En peligro (EN)
+- 2008 — En peligro crítico (CR)
+- 2006 — En peligro crítico (CR)
+- 2002 — En peligro crítico (CR) como Felis lynx pardina
+- 1996 — En peligro (EN) como Felis lynx pardina
+- 1994 — En peligro (E) como Felis lynx pardina
+- 1990 — En peligro (E) como Felis pardina
+- 1988 — En peligro (E) como Felis pardina
+- 1986 — En peligro (E) como Felis pardina
+- 1965 — "Raramente visto y se cree que su número está en descenso" como Felis lynx pardina
 
 ### Descripción
 
@@ -294,10 +296,34 @@ Cada lince tiene un patrón único de manchas, como si fuera una huella digital 
 
 ## Tortuga Lora
 
-Localización: principalmente en la zona oeste del océano Atlántico del Norte y la gran mayoría de los adultos ocurren dentro del Golfo de México
+### Localización
 
-Estado de conservación (año): La UICN la clasifica como una especie en Peligro Critico de Extinción.
+Principalmente en la zona oeste del océano Atlántico del Norte y la gran mayoría de los adultos encontrándose dentro del Golfo de México
 
-Breve descripción: La tortuga lora, cotorra, bastarda o también llamada golfina, es una hermosa especie visiblemente diferente al resto de las tortugas marinas
+### Estado de conservación
 
-Fun fact: El sexo de las crías de las tortugas depende de la temperatura de la arena donde se ponen los huevos. El cambio climático puede provocar un aumento de las temperaturas. Temperaturas más altas podrían provocar que la arena se caliente, lo cual llevaría a un aumento de la proporción de crías hembra.
+La UICN la clasifica como una especie en Peligro Crítico de Extinción desde 1996
+
+- 2019 — En peligro crítico (CR)
+- 1996 — En peligro crítico (CR)
+- 1994 — En peligro (E)
+- 1990 — En peligro (E)
+- 1988 — En peligro (E)
+- 1986 — En peligro (E)
+- 1982 — En peligro (E)
+
+### Descripción
+
+La tortuga lora, cotorra, bastarda o también llamada golfina, es una hermosa especie visiblemente diferente al resto de las tortugas marinas por su pequeño tamaño.
+
+### Curiosidad
+
+El sexo de las crías de las tortugas depende de la temperatura de la arena donde se ponen los huevos. El cambio climático puede provocar un aumento de las temperaturas. Temperaturas más altas podrían provocar que la arena se caliente, lo cual llevaría a un aumento de la proporción de crías hembra.
+
+---
+
+- [Tortuga Lora en Wikipedia](https://es.wikipedia.org/wiki/Lepidochelys_kempii)
+- [Tortuga Lora en Animalia](https://animalia.bio/es/kemps-ridley-sea-turtle)
+- [Tortuga Lora en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/11533/155057916)
+
+![Tortuga Lora](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg/1599px-Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg?20130913202850)

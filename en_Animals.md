@@ -38,7 +38,11 @@
   - [Conservation status](#conservation-status-5)
   - [Description](#description-5)
   - [Fun fact](#fun-fact-5)
-- [Olive Ridley Turtle](#olive-ridley-turtle)
+- [Kemp's Ridley](#kemps-ridley)
+  - [Location](#location-6)
+  - [Conservation status](#conservation-status-6)
+  - [Description](#description-6)
+  - [Fun fact](#fun-fact-6)
 
 </details>
  
@@ -77,17 +81,17 @@ In Eastern Russia, in the Amur River basin, and in China, Japan and other parts 
 
 #### Conservation status
 
-2021 — Vulnerable (VU)
-2016 — Endangered (EN)
-2013 — Endangered (EN)
-2012 — Endangered (EN)
-2009 — Endangered (EN)
-2008 — Endangered (EN)
-2004 — Endangered (EN)
-2000 — Endangered (EN)
-1996 — Vulnerable (VU)
-1994 — Vulnerable (VU)
-1988 — Threatened (T)
+- 2021 — Vulnerable (VU)
+- 2016 — Endangered (EN)
+- 2013 — Endangered (EN)
+- 2012 — Endangered (EN)
+- 2009 — Endangered (EN)
+- 2008 — Endangered (EN)
+- 2004 — Endangered (EN)
+- 2000 — Endangered (EN)
+- 1996 — Vulnerable (VU)
+- 1994 — Vulnerable (VU)
+- 1988 — Threatened (T)
 
 #### Description
 
@@ -107,12 +111,12 @@ Inhabits temperate climates, in the mountains of Nepal and northern Burma, as we
 
 Endangered according to the IUCN Red List since 2015.
 
-2015 — Endangered (EN)
-2008 — Vulnerable (VU)
-1996 — Endangered (EN)
-1994 — Vulnerable (V)
-1990 — Insufficiently Known (K)
-1988 — Insufficiently Known (K)
+- 2015 — Endangered (EN)
+- 2008 — Vulnerable (VU)
+- 1996 — Endangered (EN)
+- 1994 — Vulnerable (V)
+- 1990 — Insufficiently Known (K)
+- 1988 — Insufficiently Known (K)
 
 ### Description
 
@@ -141,9 +145,9 @@ It is found in Canada (southeast Manitoba and northwestern Ontario), the United 
 
 Vulnerable according to the IUCN Red List since 2015.
 
-2015 — Vulnerable (VU)
-2008 — Least Concern (LC)
-1996 — Lower Risk/least concern (LR/lc)
+- 2015 — Vulnerable (VU)
+- 2008 — Least Concern (LC)
+- 1996 — Lower Risk/least concern (LR/lc)
 
 ### Description
 
@@ -171,11 +175,11 @@ Lives in coastal salt marshes and dry, clayey deserts (Egypt and Libya).
 
 Has been classified as Data Deficient since 2016. Before that, it was classified as Vulnerable in 2008.
 
-2016 — Data Deficient (DD)
-2008 — Vulnerable (VU)
-2004 — Data Deficient (DD)
-1996 — Endangered (EN)
-1994 — Vulnerable (V)
+- 2016 — Data Deficient (DD)
+- 2008 — Vulnerable (VU)
+- 2004 — Data Deficient (DD)
+- 1996 — Endangered (EN)
+- 1994 — Vulnerable (V)
 
 ### Description
 
@@ -229,7 +233,7 @@ There are 8 species of pangolins, all of which are threatened with extinction.
 
 ### Location
 
-It's habitat is in the bushlands, central African forests and savannahs, and the Asian pangolin ranges from Borneo to Pakistan.
+It's habitat is in the bushlands, central African forests and savannas, and the Asian pangolin ranges from Borneo to Pakistan.
 
 ### Conservation status
 
@@ -256,23 +260,23 @@ Apart from being the apparent cause of the coronavirus. Their name ‘pangolin�
 
 ### Location
 
-Spain and Portugal (Mediterranean forests). It's typical habitat is the Mediterranean scrubland, at altitudes between 400 and 1,300 m. except in the Doñana region, where it lives at sea level.
+Spain and Portugal (Mediterranean forests). Its typical habitat is the Mediterranean scrubland, at altitudes between 400 and 1,300 m. except in the Doñana region, where it lives at sea level.
 
 ### Conservation status
 
 Endangered since 1986, but since June 2024 it has been downgraded from ‘endangered’ to ‘vulnerable’ on the IUCN Red List.
 
-2023 — Vulnerable (VU)
-2015 — Endangered (EN)
-2008 — Critically Endangered (CR)
-2006 — Critically Endangered (CR)
-2002 — Critically Endangered (CR) as Felis lynx pardina
-1996 — Endangered (EN) as Felis lynx pardina
-1994 — Endangered (E) as Felis lynx pardina
-1990 — Endangered (E) as Felis pardina
-1988 — Endangered (E) as Felis pardina
-1986 — Endangered (E) as Felis pardina
-1965 — "Very rare and believed to be decreasing in numbers" as Felis lynx pardina
+- 2023 — Vulnerable (VU)
+- 2015 — Endangered (EN)
+- 2008 — Critically Endangered (CR)
+- 2006 — Critically Endangered (CR)
+- 2002 — Critically Endangered (CR) as Felis lynx pardina
+- 1996 — Endangered (EN) as Felis lynx pardina
+- 1994 — Endangered (E) as Felis lynx pardina
+- 1990 — Endangered (E) as Felis pardina
+- 1988 — Endangered (E) as Felis pardina
+- 1986 — Endangered (E) as Felis pardina
+- 1965 — "Very rare and believed to be decreasing in numbers" as Felis lynx pardina
 
 ### Description
 
@@ -291,12 +295,36 @@ Each lynx has a unique pattern of spots, like a fingerprint, and one of the most
 
 ![Iberian Lynx](https://upload.wikimedia.org/wikipedia/commons/1/1c/Iberian_lynx_meeting.jpg)
 
-## Olive Ridley Turtle
+## Kemp's Ridley
 
-Location: Primarily in the western North Atlantic Ocean, with the vast majority of adults occurring within the Gulf of Mexico.
+### Location
 
-Conservation status (year): IUCN classifies as Critically Endangered.
+Primarily in the western North Atlantic Ocean, with the vast majority of adults occurring within the Gulf of Mexico.
 
-Brief description: The olive ridley or obastard is a beautiful species visibly different from other sea turtles.
+### Conservation status
 
-Fun fact: The sex of turtle hatchlings depends on the temperature of the sand where the eggs are laid. Climate change may cause temperatures to rise. Higher temperatures could cause the sand to warm up, leading to an increase in the proportion of female hatchlings
+IUCN classifies it as Critically Endangered since 1996.
+
+- 2019 — Critically Endangered (CR)
+- 1996 — Critically Endangered (CR)
+- 1994 — Endangered (E)
+- 1990 — Endangered (E)
+- 1988 — Endangered (E)
+- 1986 — Endangered (E)
+- 1982 — Endangered (E)
+
+### Description
+
+The Kemp's Ridley is a beautiful species visibly different from other sea turtles by its small size.
+
+### Fun fact
+
+The sex of turtle hatchlings depends on the temperature of the sand where the eggs are laid. Climate change may cause temperatures to rise. Higher temperatures could cause the sand to warm up, leading to an increase in the proportion of female hatchlings
+
+---
+
+- [Kemp's Ridley on Wikipedia](https://en.wikipedia.org/wiki/Kemp%27s_ridley_sea_turtle)
+- [Kemp's Ridley on Animalia](https://animalia.bio/kemps-ridley-sea-turtle)
+- [Kemp's Ridley on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/11533/155057916)
+
+![Kemp's Ridley](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg/1599px-Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg?20130913202850)
