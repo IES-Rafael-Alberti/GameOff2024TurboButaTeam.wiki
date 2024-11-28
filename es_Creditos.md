@@ -78,7 +78,3 @@ Music idem
 ## Agradecimientos Especiales
 
 - La Comunidad de Godot, por crear una gran herramienta 🤖
-- Mar, por su gran arte y consejos estéticos 🖌️
-- Antonio, por su ayuda de programación y su pensamiento organizado 💻
-- Dino, por su apoyo diario 🐸
-- Javi, por su 24/7 ayuda como "Mago de Linux" 🧙‍♂️
