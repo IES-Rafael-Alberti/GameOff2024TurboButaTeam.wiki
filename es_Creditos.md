@@ -5,99 +5,80 @@
 <details>
   <summary>Tabla de contenidos</summary>
 
-- [Production](#production)
-  - [Game Director \& Producer](#game-director--producer)
-  - [Project Management/Assistance](#project-managementassistance)
-- [Design](#design)
-- [Programming/Engineering](#programmingengineering)
-- [Writers](#writers)
-- [Art/Graphics](#artgraphics)
+- [Producción](#producción)
+- [Diseño](#diseño)
+- [Programación](#programación)
+- [Narrativa](#narrativa)
+- [Arte](#arte)
 - [Audio](#audio)
-- [Quality Assurance](#quality-assurance)
-- [Localization](#localization)
-- [Marketing](#marketing)
-- [Public Relations](#public-relations)
-- [Creative Services](#creative-services)
-- [Support](#support)
-- [Special Thanks](#special-thanks)
+- [Control de Calidad](#control-de-calidad)
+- [Localización](#localización)
+- [Marketing \& Relaciones Públicas](#marketing--relaciones-públicas)
+- [Agradecimientos Especiales](#agradecimientos-especiales)
 </details>
 
 ---
 
-## Production
+## Producción
 
-### Game Director & Producer
+- Javier Jiménez-Alfaro Hacha
+- Paula Rumeu Romero
 
-Javier Jiménez-Alfaro Hacha
+## Diseño
 
-### Project Management/Assistance
+- Eduardo Daza Villanueva
+- Ana Montes De Ory
+- Javier Jiménez-Alfaro Hacha
+- Sergio Hiniesta Mendoza
+- Alicia Gómez Revilla
+- Paula Rumeu Romero
 
-Paula Rumeu Romero
+## Programación
 
-## Design
+- Javier Jiménez-Alfaro Hacha
+- Sergio Hiniesta Mendoza
+- Eduardo Daza Villanueva
 
-Original Concept Edu
-Creative Director Alicia
-Design Director Javi, Ana
-Card Designer Javi, Sergio, Alicia
-Research Alicia, Paula,
+## Narrativa
 
-## Programming/Engineering
+- Javier Jiménez-Alfaro Hacha
+- Alicia Gómez Revilla
+- Paula Rumeu Romero
 
-Audio/Sound Programming Javi, sergio
-Mechanics Programming Edu, Sergio
-Scripter Javi, Sergio, Edu
-Shaders Programming Sergio technical artist
-dialogo javi edu
+## Arte
 
-## Writers
-
-Writing Javi
-Plot Javi, Alicia, Paula
-Scenario Alicia Javi
-Narrative Designer Javi, Alicia
-Dialogue Javi
-Linguistics Javi
-
-## Art/Graphics
-
-Art Director ALicia
-Character Design Alicia
-Cards Design Alicia
-Background artist Alicia Paula
-UI Artist/Graphics Alicia
+- Alicia Gómez Revilla
+- Paula Rumeu Romero
 
 ## Audio
 
 Sound Effects (Externo, esperando licencias)
 Music idem
 
-## Quality Assurance
+## Control de Calidad
 
-Quality Control: Sergio, Edu, Javi, Alicia, Paula
+- Sergio Hiniesta Mendoza
+- Eduardo Daza Villanueva
+- Javier Jiménez-Alfaro Hacha
+- Alicia Gómez Revilla
+- Paula Rumeu Romero
 
-## Localization
+## Localización
 
-Localization Javi, Paula, alicia, edu
+- Javier Jiménez-Alfaro Hacha
+- Paula Rumeu Romero
+- Alicia Gómez Revilla
+- Eduardo Daza Villanueva
 
-## Marketing
+## Marketing & Relaciones Públicas
 
-Brand Management: Paula
+- Paula Rumeu Romero
 
-## Public Relations
 
-Social Media Manager: Paula
+## Agradecimientos Especiales
 
-## Creative Services
-
-Documentation: Paula, Alicia, Edu
-Cover Art Alicia
-Promotional Art Alicia Paula
-
-## Support
-
-Profesores
-
-## Special Thanks
-
-hecho en el proyecto
+- La Comunidad de Godot, por crear una gran herramienta 🤖
+- Mar, por su gran arte y consejos estéticos 🖌️
+- Antonio, por su ayuda de programación y su pensamiento organizado 💻
+- Dino, por su apoyo diario 🐸
+- Javi, por su 24/7 ayuda como "Mago de Linux" 🧙‍♂️
