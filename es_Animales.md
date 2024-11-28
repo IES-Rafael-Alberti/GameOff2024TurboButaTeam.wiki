@@ -49,6 +49,10 @@
   - [Descripción](#descripción-7)
   - [Curiosidad](#curiosidad-7)
 - [Búfalo de Agua](#búfalo-de-agua)
+  - [Localización](#localización-8)
+  - [Estado de conservación](#estado-de-conservación-7)
+  - [Descripción](#descripción-8)
+  - [Curiosidad](#curiosidad-8)
 
 </details>
 
@@ -344,6 +348,7 @@ Se distribuye por India, Bangladés, Birmania, sur de China, Vietnam, Laos, Camb
 
 Se encuentra en estado vulnerable según la lista roja de especies amenazadas de la UICN desde 2011
 
+- 2011 — Vulnerable (VU)
 - 2010 — Vulnerable (VU)
 
 ### Descripción
@@ -358,7 +363,7 @@ Cuando una cobra real "se pone de pie", puede estar cara a cara con un humano de
 ---
 
 - [Más curiosidades de la Cobra Real](https://www.autopista.es/planeta2030/ocho-datos-curiosos-sobre-cobra-real_264359_102.html)
-- [Cobra Real en la Wikipedia](https://es.wikipedia.org/wiki/Ophiophagus_hannah)
+- [Cobra Real en Wikipedia](https://es.wikipedia.org/wiki/Ophiophagus_hannah)
 - [Cobra Real en Animalia](https://animalia.bio/es/king-cobra)
 - [Cobra Real en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/177540/1491874)
 
@@ -366,12 +371,35 @@ Cuando una cobra real "se pone de pie", puede estar cara a cara con un humano de
 
 ## Búfalo de Agua
 
-localización: se encuentran en India, Nepal, Bután, Tailandia y Camboya con una población indeterminada en Birmania.
+### Localización
 
-Estado de conservación: En peligro de extinción según la lista roja de especies amenazadas de la UICN desde 2016
+Se encuentran en India, Nepal, Bután, Tailandia y Camboya con una población indeterminada en Birmania.
 
-Breve descripción: El búfalo de agua salvaje es mayor y más pesado que el doméstico. La capa va del gris ceniza al negro. El pelo es moderadamente largo, con un mechón en la frente. Las orejas son relativamente pequeñas. La punta de la cola es peluda. Las pezuñas son grandes y abiertas.
+### Estado de conservación
 
-Fun fact: El apelativo de «búfalo acuático» o «búfalo de agua» procede de su preferencia por las áreas encharcadas o pantanosas, donde se sumerge parcialmente y camina sobre el lodo del fondo sin dificultad, gracias a sus anchas pezuñas que le impiden hundirse en exceso.
+En peligro de extinción según la lista roja de especies amenazadas de la UICN desde 2016
 
-https://www.iucnredlist.org/es/species/3129/46364616
+- 2016 — En peligro (EN)
+- 2008 — En peligro (EN)
+- 1996 — En peligro (EN) como Bubalus bubalis
+- 1994 — En peligro (E) como Bubalus arnee
+- 1990 — En peligro (E) como Bubalus bubalis
+- 1988 — En peligro (E) como Bubalus bubalis
+- 1986 — En peligro (E) como Bubalus bubalis
+- 1965 — "No muy raro pero se cree que está amenazado, requiere vigilancia" como Bubalus bubalis
+
+### Descripción
+
+El búfalo de agua salvaje es mayor y más pesado que el doméstico. Con una capa que va del gris ceniza al negro. Tiene el pelo moderadamente largo, con un mechón en la frente y en la punta de la cola. Sus orejas son relativamente pequeñas pero sus pezuñas son grandes y abiertas.
+
+### Curiosidad
+
+El apelativo de «búfalo acuático» o «búfalo de agua» procede de su preferencia por las áreas encharcadas o pantanosas, donde se sumerge parcialmente y camina sobre el lodo del fondo sin dificultad, gracias a sus anchas pezuñas que le impiden hundirse en exceso.
+
+---
+
+- [Búfalo de Agua en Wikipedia](https://es.wikipedia.org/wiki/Bubalus_arnee)
+- [Búfalo de Agua en Animalia](https://animalia.bio/es/water-buffalo)
+- [Búfalo de Agua en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/species/3128/46363189)
+
+![Búfalos de agua](https://upload.wikimedia.org/wikipedia/commons/5/56/Wild_water_buffalo_Lunugamvehera_NP.JPG)

@@ -49,6 +49,10 @@
   - [Description](#description-7)
   - [Fun fact](#fun-fact-7)
 - [Wild Water Buffalo](#wild-water-buffalo)
+  - [Location](#location-8)
+  - [Conservation status](#conservation-status-8)
+  - [Description](#description-8)
+  - [Fun fact](#fun-fact-8)
 
 </details>
  
@@ -345,6 +349,7 @@ Distributed in India, Bangladesh, Burma, southern China, Vietnam, Laos, Cambodia
 
 Vulnerable according to the IUCN Red List of Threatened Species since 2011.
 
+- 2011 — Vulnerable (VU)
 - 2010 — Vulnerable (VU)
 
 ### Description
@@ -366,14 +371,35 @@ When a king cobra ‘stands up’, it can come face to face with a human of aver
 
 ## Wild Water Buffalo
 
-In-game functionality:
+### Location
 
-Location: found in India, Nepal, Bhutan, Thailand and Cambodia with an undetermined population in Burma.
+Found in India, Nepal, Bhutan, Thailand and Cambodia with an undetermined population in Burma.
 
-Conservation status: Endangered according to the IUCN red list of threatened species since 2016.
+### Conservation status
 
-Brief description: The wild water buffalo is larger and heavier than the domestic buffalo. The coat ranges from ash grey to black. The hair is moderately long, with a tuft on the forehead. The ears are relatively small. The tip of the tail is hairy. The hooves are large and open.
+Endangered according to the IUCN red list of threatened species since 2016.
 
-Fun fact: The nickname ‘water buffalo’ or ‘water buffalo’ comes from its preference for waterlogged or swampy areas, where it partially submerges and walks on the muddy bottom without difficulty, thanks to its broad hooves which prevent it from sinking too deep.
+- 2016 — Endangered (EN)
+- 2008 — Endangered (EN)
+- 1996 — Endangered (EN) as Bubalus bubalis
+- 1994 — Endangered (E) as Bubalus arnee
+- 1990 — Endangered (E) as Bubalus bubalis
+- 1988 — Endangered (E) as Bubalus bubalis
+- 1986 — Endangered (E) as Bubalus bubalis
+- 1965 — "Less rare but believed to be threatened-requires watching" as Bubalus bubalis
 
-https://animalia.bio/es/water-buffalo
+### Description
+
+The wild water buffalo is larger and heavier than the domestic buffalo. With a coat ranging from ash gray to black. It has moderately long hair, with a tuft on the forehead and at the tip of the tail. Its ears are relatively small but its hooves are large and open.
+
+### Fun fact
+
+The nickname ‘water buffalo’ comes from its preference for waterlogged or swampy areas, where it partially submerges and walks on the muddy bottom without difficulty, thanks to its broad hooves which prevent it from sinking too deep.
+
+---
+
+- [Wild Water Buffalo on Wikipedia](https://en.wikipedia.org/wiki/Wild_water_buffalo)
+- [Wild Water Buffalo on Animalia](https://animalia.bio/water-buffalo)
+- [Wild Water Buffalo on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/3128/46363189)
+
+![Wild Water Buffaloes](https://upload.wikimedia.org/wikipedia/commons/5/56/Wild_water_buffalo_Lunugamvehera_NP.JPG)
