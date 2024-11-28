@@ -43,6 +43,8 @@
   - [Conservation status](#conservation-status-6)
   - [Description](#description-6)
   - [Fun fact](#fun-fact-6)
+- [King Cobra](#king-cobra)
+- [Wild Water Buffalo](#wild-water-buffalo)
 
 </details>
  
@@ -328,3 +330,35 @@ The sex of turtle hatchlings depends on the temperature of the sand where the eg
 - [Kemp's Ridley on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/11533/155057916)
 
 ![Kemp's Ridley](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg/1599px-Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg?20130913202850)
+
+
+## King Cobra
+
+Location: Distributed in India, Bangladesh, Burma, southern China, Vietnam, Laos, Cambodia, Thailand, Malaysia, Indonesia and the Philippines.
+
+Conservation status: Vulnerable according to the IUCN Red List of Threatened Species since 2011.
+
+Brief description:  It is a large snake, with a hood (typical of cobras) not as pronounced as the cobras of the genus Naja. Its colouring is usually brownish or olive, sometimes yellowish, with lighter coloured ventral patches; the scales on the head are bordered with black.
+
+Fun fact: There are hundreds of species of venomous snakes in the animal kingdom, but the king cobra is the longest of them all. It is on average three to four metres long and usually weighs around 6 kilograms.
+When a king cobra ‘stands up’, it can come face to face with a human of average height.
+
+https://www.iucnredlist.org/species/177540/1491874
+
+https://www.autopista.es/planeta2030/ocho-datos-curiosos-sobre-cobra-real_264359_102.html
+
+
+## Wild Water Buffalo
+
+In-game functionality:
+
+Location: found in India, Nepal, Bhutan, Thailand and Cambodia with an undetermined population in Burma.
+
+Conservation status: Endangered according to the IUCN red list of threatened species since 2016.
+
+Brief description:  The wild water buffalo is larger and heavier than the domestic buffalo. The coat ranges from ash grey to black. The hair is moderately long, with a tuft on the forehead. The ears are relatively small. The tip of the tail is hairy. The hooves are large and open.
+
+Fun fact: The nickname ‘water buffalo’ or ‘water buffalo’ comes from its preference for waterlogged or swampy areas, where it partially submerges and walks on the muddy bottom without difficulty, thanks to its broad hooves which prevent it from sinking too deep. 
+
+https://animalia.bio/es/water-buffalo
+
