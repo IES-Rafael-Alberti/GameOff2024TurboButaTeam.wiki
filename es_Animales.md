@@ -34,6 +34,10 @@
   - [Descripción](#descripción-4)
   - [Curiosidad](#curiosidad-4)
 - [Lince ibérico](#lince-ibérico)
+  - [Localización](#localización-5)
+  - [Estado de conservación](#estado-de-conservación-4)
+  - [Descripción](#descripción-5)
+  - [Curiosidad](#curiosidad-5)
 - [Tortuga Lora](#tortuga-lora)
 
 </details>
@@ -244,23 +248,49 @@ A parte de ser la aparente causa del coronavirus. Su nombre "pangolín" se deriv
 ---
 
 - [Pangolín en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/pangolin)
-- [Curiosidades del pangolín](https://www.worldanimalprotection.cr/noticias-y-blogs/blogs/pangolin-datos-curiosos-animales-silvestres/)
 - [Familia de los pangolines en Wikipedia](https://es.wikipedia.org/wiki/Manis)
+- [Curiosidades del pangolín](https://www.worldanimalprotection.cr/noticias-y-blogs/blogs/pangolin-datos-curiosos-animales-silvestres/)
 - [Familia de los pangolines en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/search?taxonomies=101561&searchType=species)
 
 ![Pangolín](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg/1600px-Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg?20120313012642)
 
 ## Lince ibérico
 
-Localización: España y Portugal (bosques mediterráneos). Su hábitat típico es el monte mediterráneo, en altitudes comprendidas entre 400 y 1.300 m. salvo en la región de Doñana, donde vive al nivel del mar.
+### Localización
 
-Estado de conservación (año): En peligro de extinción desde 1986, pero desde junio de 2024 ha pasado de “en peligro de extinción” a “vulnerable” en la Lista Roja de la IUCN
+España y Portugal (bosques mediterráneos). Su hábitat típico es el monte mediterráneo, en altitudes comprendidas entre 400 y 1.300 m. salvo en la región de Doñana, donde vive al nivel del mar.
 
-Breve descripción: Es uno de los felinos más amenazados del mundo. Tiene un pelaje moteado y orejas con pinceles negros característicos. Se alimenta principalmente de conejos.
+### Estado de conservación
 
-Fun fact: Cada lince tiene un patrón único de manchas, como si fuera una huella digital y además una de las características más reconocibles del lince ibérico es su vista. Este felino se vale de ella para cazar y es que puede reconocer a un roedor a más de 75 metros de distancia, a un conejo a 300 metros y a un cervatillo a casi 500 metros.
+En peligro de extinción desde 1986, pero desde junio de 2024 ha pasado de “en peligro de extinción” a “vulnerable” en la Lista Roja de la IUCN
+
+2023 — Vulnerable (VU)
+2015 — En peligro (EN)
+2008 — En peligro crítico (CR)
+2006 — En peligro crítico (CR)
+2002 — En peligro crítico (CR) como Felis lynx pardina
+1996 — En peligro (EN) como Felis lynx pardina
+1994 — En peligro (E) como Felis lynx pardina
+1990 — En peligro (E) como Felis pardina
+1988 — En peligro (E) como Felis pardina
+1986 — En peligro (E) como Felis pardina
+1965 — "Very rare and believed to be decreasing in numbers" como Felis lynx pardina
+
+### Descripción
+
+Es uno de los felinos más amenazados del mundo. Tiene un pelaje moteado y orejas con pinceles negros característicos. Se alimenta principalmente de conejos.
+
+### Curiosidad
+
+Cada lince tiene un patrón único de manchas, como si fuera una huella digital y además una de las características más reconocibles del lince ibérico es su vista. Este felino se vale de ella para cazar y es que puede reconocer a un roedor a más de 75 metros de distancia, a un conejo a 300 metros y a un cervatillo a casi 500 metros.
 
 ---
+
+- [Lince ibérico en Wikipedia](https://es.wikipedia.org/wiki/Lynx_pardinus)
+- [Lince ibérico en Animalia](https://animalia.bio/es/iberian-lynx)
+- [Lince ibérico en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/12520/218695618)
+
+![Linces ibéricos](https://upload.wikimedia.org/wikipedia/commons/1/1c/Iberian_lynx_meeting.jpg)
 
 ## Tortuga Lora
 

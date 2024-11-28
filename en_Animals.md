@@ -34,6 +34,10 @@
   - [Description](#description-4)
   - [Fun fact](#fun-fact-4)
 - [Iberian Lynx](#iberian-lynx)
+  - [Location](#location-5)
+  - [Conservation status](#conservation-status-5)
+  - [Description](#description-5)
+  - [Fun fact](#fun-fact-5)
 - [Olive Ridley Turtle](#olive-ridley-turtle)
 
 </details>
@@ -243,19 +247,49 @@ Apart from being the apparent cause of the coronavirus. Their name ‘pangolin�
 
 - [Pangolin on worldwildlife.org](https://www.worldwildlife.org/species/pangolin)
 - [Pangolin family on Wikipedia](https://es.wikipedia.org/wiki/Manis)
+- [Pangolin specialist group](https://pangolinsg.org/)
 - [Pangolin family on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/search?taxonomies=101561&searchType=species)
 
 ![Pangolin](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg/1600px-Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg?20120313012642)
 
 ## Iberian Lynx
 
-Location: Spain and Portugal (Mediterranean forests). Its typical habitat is the Mediterranean scrubland, at altitudes between 400 and 1,300 m. except in the Doñana region, where it lives at sea level.
+### Location
 
-Conservation status (year): Endangered since 1986, but since June 2024 it has been downgraded from ‘endangered’ to ‘vulnerable’ on the IUCN Red List.
+Spain and Portugal (Mediterranean forests). It's typical habitat is the Mediterranean scrubland, at altitudes between 400 and 1,300 m. except in the Doñana region, where it lives at sea level.
 
-Brief description: One of the world's most endangered felines. It has a mottled coat and distinctive black brush ears. It feeds mainly on rabbits.
+### Conservation status
 
-Fun fact: Each lynx has a unique pattern of spots, like a fingerprint, and one of the most recognisable characteristics of the Iberian lynx is its eyesight. It can recognise a rodent at a distance of more than 75 metres, a rabbit at 300 metres and a fawn at almost 500 metres.
+Endangered since 1986, but since June 2024 it has been downgraded from ‘endangered’ to ‘vulnerable’ on the IUCN Red List.
+
+2023 — Vulnerable (VU)
+2015 — Endangered (EN)
+2008 — Critically Endangered (CR)
+2006 — Critically Endangered (CR)
+2002 — Critically Endangered (CR) as Felis lynx pardina
+1996 — Endangered (EN) as Felis lynx pardina
+1994 — Endangered (E) as Felis lynx pardina
+1990 — Endangered (E) as Felis pardina
+1988 — Endangered (E) as Felis pardina
+1986 — Endangered (E) as Felis pardina
+1965 — "Very rare and believed to be decreasing in numbers" as Felis lynx pardina
+
+### Description
+
+One of the world's most endangered felines. It has a mottled coat and distinctive black brush ears. It feeds mainly on rabbits.
+
+### Fun fact
+
+Each lynx has a unique pattern of spots, like a fingerprint, and one of the most recognisable characteristics of the Iberian lynx is its eyesight. It can recognise a rodent at a distance of more than 75 metres, a rabbit at 300 metres and a fawn at almost 500 metres.
+
+---
+
+- [Iberian Lynx on Wikipedia](https://en.wikipedia.org/wiki/Iberian_lynx)
+- [Iberian Lynx on WWF](https://gifts.worldwildlife.org/gift-center/gifts/species-adoptions/lynx)
+- [Iberian Lynx on Animalia](https://animalia.bio/iberian-lynx)
+- [Iberian Lynx on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/12520/218695618)
+
+![Iberian Lynx](https://upload.wikimedia.org/wikipedia/commons/1/1c/Iberian_lynx_meeting.jpg)
 
 ## Olive Ridley Turtle
 
