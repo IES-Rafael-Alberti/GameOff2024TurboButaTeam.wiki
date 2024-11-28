@@ -44,6 +44,10 @@
   - [Description](#description-6)
   - [Fun fact](#fun-fact-6)
 - [King Cobra](#king-cobra)
+  - [Location](#location-7)
+  - [Conservation status](#conservation-status-7)
+  - [Description](#description-7)
+  - [Fun fact](#fun-fact-7)
 - [Wild Water Buffalo](#wild-water-buffalo)
 
 </details>
@@ -331,22 +335,34 @@ The sex of turtle hatchlings depends on the temperature of the sand where the eg
 
 ![Kemp's Ridley](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg/1599px-Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg?20130913202850)
 
-
 ## King Cobra
 
-Location: Distributed in India, Bangladesh, Burma, southern China, Vietnam, Laos, Cambodia, Thailand, Malaysia, Indonesia and the Philippines.
+### Location
 
-Conservation status: Vulnerable according to the IUCN Red List of Threatened Species since 2011.
+Distributed in India, Bangladesh, Burma, southern China, Vietnam, Laos, Cambodia, Thailand, Malaysia, Indonesia and the Philippines.
 
-Brief description:  It is a large snake, with a hood (typical of cobras) not as pronounced as the cobras of the genus Naja. Its colouring is usually brownish or olive, sometimes yellowish, with lighter coloured ventral patches; the scales on the head are bordered with black.
+### Conservation status
 
-Fun fact: There are hundreds of species of venomous snakes in the animal kingdom, but the king cobra is the longest of them all. It is on average three to four metres long and usually weighs around 6 kilograms.
+Vulnerable according to the IUCN Red List of Threatened Species since 2011.
+
+- 2010 — Vulnerable (VU)
+
+### Description
+
+It is a large snake, with a hood (typical of cobras) not as pronounced as the cobras of the genus Naja. Its coloration is usually brownish or olive, sometimes yellowish, with ventral patches of a lighter color; the scales of the head are bordered with black.
+
+### Fun fact
+
+There are hundreds of species of venomous snakes in the animal kingdom, but the king cobra is the longest of them all. It is on average three to four metres long and usually weighs around 6 kilograms.
 When a king cobra ‘stands up’, it can come face to face with a human of average height.
 
-https://www.iucnredlist.org/species/177540/1491874
+---
 
-https://www.autopista.es/planeta2030/ocho-datos-curiosos-sobre-cobra-real_264359_102.html
+- [King Cobra on Wikipedia](https://en.wikipedia.org/wiki/King_cobra)
+- [King Cobra on Animalia](https://animalia.bio/king-cobra)
+- [King Cobra on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/177540/1491874)
 
+![King Cobra](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ophiophagus_hannah_381373252.jpg/800px-Ophiophagus_hannah_381373252.jpg?20240720164442)
 
 ## Wild Water Buffalo
 
@@ -356,9 +372,8 @@ Location: found in India, Nepal, Bhutan, Thailand and Cambodia with an undetermi
 
 Conservation status: Endangered according to the IUCN red list of threatened species since 2016.
 
-Brief description:  The wild water buffalo is larger and heavier than the domestic buffalo. The coat ranges from ash grey to black. The hair is moderately long, with a tuft on the forehead. The ears are relatively small. The tip of the tail is hairy. The hooves are large and open.
+Brief description: The wild water buffalo is larger and heavier than the domestic buffalo. The coat ranges from ash grey to black. The hair is moderately long, with a tuft on the forehead. The ears are relatively small. The tip of the tail is hairy. The hooves are large and open.
 
-Fun fact: The nickname ‘water buffalo’ or ‘water buffalo’ comes from its preference for waterlogged or swampy areas, where it partially submerges and walks on the muddy bottom without difficulty, thanks to its broad hooves which prevent it from sinking too deep. 
+Fun fact: The nickname ‘water buffalo’ or ‘water buffalo’ comes from its preference for waterlogged or swampy areas, where it partially submerges and walks on the muddy bottom without difficulty, thanks to its broad hooves which prevent it from sinking too deep.
 
 https://animalia.bio/es/water-buffalo
-

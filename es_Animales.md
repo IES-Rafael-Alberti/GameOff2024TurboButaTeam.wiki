@@ -44,6 +44,10 @@
   - [Descripción](#descripción-6)
   - [Curiosidad](#curiosidad-6)
 - [Cobra Real](#cobra-real)
+  - [Localización](#localización-7)
+  - [Estado de conservación](#estado-de-conservación-6)
+  - [Descripción](#descripción-7)
+  - [Curiosidad](#curiosidad-7)
 - [Búfalo de Agua](#búfalo-de-agua)
 
 </details>
@@ -330,17 +334,35 @@ El sexo de las crías de las tortugas depende de la temperatura de la arena dond
 
 ![Tortuga Lora](https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg/1599px-Kemps_Ridley_Sea_Turtle%2C_Texas_%285984946972%29.jpg?20130913202850)
 
-
 ## Cobra Real
 
-localización: Se distribuye por India, Bangladés, Birmania, sur de China, Vietnam, Laos, Camboya, Tailandia, Malasia, Indonesia y Filipinas.
+### Localización
 
-Estado de conservación: Se encuentra en estado vulnerable según la lista roja de especies amenazadas de la UICN desde 2011
+Se distribuye por India, Bangladés, Birmania, sur de China, Vietnam, Laos, Camboya, Tailandia, Malasia, Indonesia y Filipinas.
 
-Breve descripción:  Es una serpiente de gran tamaño, con una capucha (propia de las cobras) no tan pronunciada como las cobras del género Naja. Su coloración suele ser parda u olivácea, a veces amarillenta, con parches ventrales de un color más claro; las escamas de la cabeza están orladas de negro.
+### Estado de conservación
 
-Fun fact: Hay cientos de especies de serpientes venenosas en el reino animal, pero la cobra real es la más larga de todas. Tiene de media entre tres y cuatro metros de largo y por lo general pesa alrededor de 6 kilogramos de peso.
-Cuando una cobra real "se pone de pie", puede estar cara a cara con un humano de estatura media
+Se encuentra en estado vulnerable según la lista roja de especies amenazadas de la UICN desde 2011
+
+- 2010 — Vulnerable (VU)
+
+### Descripción
+
+Es una serpiente de gran tamaño, con una capucha (propia de las cobras) no tan pronunciada como las cobras del género Naja. Su coloración suele ser parda u olivácea, a veces amarillenta, con parches ventrales de un color más claro; las escamas de la cabeza están orladas de negro.
+
+### Curiosidad
+
+Hay cientos de especies de serpientes venenosas en el reino animal, pero la cobra real es la más larga de todas. Tiene de media entre tres y cuatro metros de largo y por lo general pesa alrededor de 6 kilogramos de peso.
+Cuando una cobra real "se pone de pie", puede estar cara a cara con un humano de estatura media.
+
+---
+
+- [Más curiosidades de la Cobra Real](https://www.autopista.es/planeta2030/ocho-datos-curiosos-sobre-cobra-real_264359_102.html)
+- [Cobra Real en la Wikipedia](https://es.wikipedia.org/wiki/Ophiophagus_hannah)
+- [Cobra Real en Animalia](https://animalia.bio/es/king-cobra)
+- [Cobra Real en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/177540/1491874)
+
+![Cobra Real](https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Ophiophagus_hannah_381373252.jpg/800px-Ophiophagus_hannah_381373252.jpg?20240720164442)
 
 ## Búfalo de Agua
 
@@ -348,7 +370,7 @@ localización: se encuentran en India, Nepal, Bután, Tailandia y Camboya con un
 
 Estado de conservación: En peligro de extinción según la lista roja de especies amenazadas de la UICN desde 2016
 
-Breve descripción:  El búfalo de agua salvaje es mayor y más pesado que el doméstico. La capa va del gris ceniza al negro. El pelo es moderadamente largo, con un mechón en la frente. Las orejas son relativamente pequeñas. La punta de la cola es peluda. Las pezuñas son grandes y abiertas.
+Breve descripción: El búfalo de agua salvaje es mayor y más pesado que el doméstico. La capa va del gris ceniza al negro. El pelo es moderadamente largo, con un mechón en la frente. Las orejas son relativamente pequeñas. La punta de la cola es peluda. Las pezuñas son grandes y abiertas.
 
 Fun fact: El apelativo de «búfalo acuático» o «búfalo de agua» procede de su preferencia por las áreas encharcadas o pantanosas, donde se sumerge parcialmente y camina sobre el lodo del fondo sin dificultad, gracias a sus anchas pezuñas que le impiden hundirse en exceso.
 
