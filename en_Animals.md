@@ -22,7 +22,12 @@
   - [Conservation status](#conservation-status-2)
   - [Description](#description-2)
   - [Fun fact](#fun-fact-2)
-- [Kangaroo rat](#kangaroo-rat)
+- [Four-toed jerboa](#four-toed-jerboa)
+  - [Location](#location-3)
+  - [Conservation status](#conservation-status-3)
+  - [Description](#description-3)
+  - [Fun fact](#fun-fact-3)
+  - [Kangaroo rat](#kangaroo-rat)
 - [Pangolin](#pangolin)
 - [Iberian Lynx](#iberian-lynx)
 - [Olive Ridley Turtle](#olive-ridley-turtle)
@@ -148,17 +153,41 @@ The skunk lifts its hind legs and raises its tail, resting on its front legs: th
 
 ![A spotted skunk showing its unusual handstand posture. Photo by Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 
-## Kangaroo rat
+## Four-toed jerboa
 
-Location: Lives in coastal salt marshes and dry, clayey deserts (Egypt and Libya).
+### Location
 
-Conservation status (year): Endangered by the IUCN in 2008.
+Lives in coastal salt marshes and dry, clayey deserts (Egypt and Libya).
 
-Brief description: A small desert rodent with long hind legs, adapted to jump and survive in arid climates.
+### Conservation status
 
-Fun fact: The four-toed gerbil has the incredible ability to leap up to 3 metres in a single stride, thanks to its powerful hind legs. This trait not only allows it to move quickly over sandy terrain, but is also its main strategy for escaping predators. In addition, its long, thin tail acts as a counterweight, helping it to maintain balance while in the air or when performing quick manoeuvres in its desert habitat.
+Has been classified as Data Deficient since 2016. Before that, it was classified as Vulnerable in 2008.
+
+2016 — Data Deficient (DD)
+2008 — Vulnerable (VU)
+2004 — Data Deficient (DD)
+1996 — Endangered (EN)
+1994 — Vulnerable (V)
+
+### Description
+
+A small desert rodent with long hind legs, adapted to jump and survive in arid climates.
+
+### Fun fact
+
+The four-toed gerbil has the incredible ability to leap up to 3 metres in a single stride, thanks to its powerful hind legs. This trait not only allows it to move quickly over sandy terrain, but is also its main strategy for escaping predators. In addition, its long, thin tail acts as a counterweight, helping it to maintain balance while in the air or when performing quick manoeuvres in its desert habitat.
 
 ---
+
+- [Four-toed jerboa on Wikipedia](https://en.wikipedia.org/wiki/Four-toed_jerboa)
+- [Four-toed jerboa on Animalia](https://animalia.bio/four-toed-jerboa)
+- [Four-toed jerboa on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/850/22201540)
+
+![Four-toed jerboa](https://upload.wikimedia.org/wikipedia/commons/c/c5/Four-toes-jerboa.jpg)
+
+### Kangaroo rat
+
+But let's not forget it's cousin, the kangaroo rat, which is also endangered.
 
 Several species of kangaroo rats are endangered. Some of them are:
 

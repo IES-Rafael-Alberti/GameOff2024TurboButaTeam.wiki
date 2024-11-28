@@ -22,7 +22,12 @@
   - [Estado de conservación](#estado-de-conservación-1)
   - [Descripción](#descripción-2)
   - [Curiosidad](#curiosidad-2)
-- [Rata canguro / Jerbo de cuatro dedos](#rata-canguro--jerbo-de-cuatro-dedos)
+- [Jerbo de cuatro dedos](#jerbo-de-cuatro-dedos)
+  - [Localización](#localización-3)
+  - [Estado de conservación](#estado-de-conservación-2)
+  - [Descripción](#descripción-3)
+  - [Curiosidad](#curiosidad-3)
+  - [Rata canguro](#rata-canguro)
 - [Pangolín](#pangolín)
 - [Lince ibérico](#lince-ibérico)
 - [Tortuga Lora](#tortuga-lora)
@@ -148,17 +153,43 @@ Levanta las patas traseras y eleva la cola, apoyándose en las patas delanteras:
 
 ![Mofeta moteada oriental haciendo el pino. Foto por Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 
-## Rata canguro / Jerbo de cuatro dedos
+## Jerbo de cuatro dedos
 
-Localización: Vive en las marismas salinas cercanas a las costas y desiertos (Egipto y Libia) arcillosos y secos.
+### Localización
 
-Estado de conservación (año): En peligro de extinción por la UICN en 2008.
+Vive en las marismas salinas cercanas a las costas y desiertos (Egipto y Libia) arcillosos y secos.
 
-Breve descripción: Es un pequeño roedor desértico de largas patas traseras, adaptado para saltar y sobrevivir en climas áridos.
+### Estado de conservación
 
-Fun fact: El jerbo de cuatro dedos tiene la increíble habilidad de realizar saltos de hasta 3 metros de distancia en una sola zancada, gracias a sus potentes patas traseras. Este rasgo no solo le permite moverse rápidamente en terrenos arenosos, sino que también es su principal estrategia para escapar de depredadores. Además, su cola larga y delgada actúa como un contrapeso, ayudándolo a mantener el equilibrio mientras está en el aire o al realizar maniobras rápidas en su hábitat desértico.
+Has been classified as Data Deficient since 2016. Before that, it was classified as Vulnerable in 2008.
+
+Ha sido clasificado en la categoría de datos insuficientes desde 2016. Antes de eso, fue clasificado como Vulnerable en 2008.
+
+2016 — Información Insuficiente (DD)
+2008 — Vulnerable (VU)
+2004 — Información Insuficiente (DD)
+1996 — En peligro (EN)
+1994 — Vulnerable (V)
+
+### Descripción
+
+Es un pequeño roedor desértico de largas patas traseras, adaptado para saltar y sobrevivir en climas áridos.
+
+### Curiosidad
+
+El jerbo de cuatro dedos tiene la increíble habilidad de realizar saltos de hasta 3 metros de distancia en una sola zancada, gracias a sus potentes patas traseras. Este rasgo no solo le permite moverse rápidamente en terrenos arenosos, sino que también es su principal estrategia para escapar de depredadores. Además, su cola larga y delgada actúa como un contrapeso, ayudándolo a mantener el equilibrio mientras está en el aire o al realizar maniobras rápidas en su hábitat desértico.
 
 ---
+
+- [Jerbo de cuatro dedos en Wikipedia](https://es.wikipedia.org/wiki/Allactaga_tetradactyla)
+- [Jerbo de cuatro dedos en Animalia](https://animalia.bio/es/four-toed-jerboa)
+- [Jerbo de cuatro dedos en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/850/22201540)
+
+![Jerbo de cuatro dedos](https://upload.wikimedia.org/wikipedia/commons/c/c5/Four-toes-jerboa.jpg)
+
+### Rata canguro
+
+Pero no nos olvidemos de su "primo" la rata canguro, que también está en peligro de extinción.
 
 Varias especies de ratas canguro están en peligro de extinción. Algunas de ellas son:
 
