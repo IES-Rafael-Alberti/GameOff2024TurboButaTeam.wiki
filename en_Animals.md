@@ -7,11 +7,11 @@
 
 - [Animals conservation status assessment](#animals-conservation-status-assessment)
 - [Crane](#crane)
-- [Red-crowned Crane](#red-crowned-crane)
-  - [Location](#location)
-  - [Conservation status](#conservation-status)
-  - [Description](#description)
-  - [Fun fact](#fun-fact)
+  - [Red-crowned Crane](#red-crowned-crane)
+    - [Location](#location)
+    - [Conservation status](#conservation-status)
+    - [Description](#description)
+    - [Fun fact](#fun-fact)
 - [Red panda](#red-panda)
   - [Location](#location-1)
   - [Conservation status](#conservation-status-1)
@@ -29,6 +29,10 @@
   - [Fun fact](#fun-fact-3)
   - [Kangaroo rat](#kangaroo-rat)
 - [Pangolin](#pangolin)
+  - [Location](#location-4)
+  - [Conservation status](#conservation-status-4)
+  - [Description](#description-4)
+  - [Fun fact](#fun-fact-4)
 - [Iberian Lynx](#iberian-lynx)
 - [Olive Ridley Turtle](#olive-ridley-turtle)
 
@@ -61,13 +65,13 @@ Some crane species are endangered. Some of them are:
 
 In the game, the species of red-crowned crane has been chosen to represent this species.
 
-## Red-crowned Crane
+### Red-crowned Crane
 
-### Location
+#### Location
 
 In Eastern Russia, in the Amur River basin, and in China, Japan and other parts of Southeast Asia.
 
-### Conservation status
+#### Conservation status
 
 2021 — Vulnerable (VU)
 2016 — Endangered (EN)
@@ -81,11 +85,11 @@ In Eastern Russia, in the Amur River basin, and in China, Japan and other parts 
 1994 — Vulnerable (VU)
 1988 — Threatened (T)
 
-### Description
+#### Description
 
 These cranes have bright white plumage, with black necks and wings in the case of males, and rather greyish in the case of females. They have a bright red bare crown on their heads, which they may puff up to indicate their mood.
 
-### Fun fact
+#### Fun fact
 
 When the leader gets tired, it moves to the back of the formation while another bird takes the lead. The birds behind squawk (produce a sound peculiar to them) to encourage those in front to maintain speed.
 
@@ -206,18 +210,42 @@ Several species of kangaroo rats are endangered. Some of them are:
 
 ## Pangolin
 
-Location: Its habitat is in the bushlands, central African forests and savannahs, and the Asian pangolin ranges from Borneo to Pakistan.
+There are 8 species of pangolins, all of which are threatened with extinction.
 
-Conservation status (year): Critically endangered between 2010 and 2015.
+| Species                | Conservation status   |
+| ---------------------- | --------------------- |
+| Sunda Pangolin         | Critically Endangered |
+| Temminck's Pangolin    | Vulnerable            |
+| Philippine Pangolin    | Critically Endangered |
+| Giant Ground Pangolin  | Endangered            |
+| White-bellied Pangolin | Endangered            |
+| Black-bellied Pangolin | Vulnerable            |
+| Indian Pangolin        | Endangered            |
+| Chinese Pangolin       | Critically Endangered |
 
-Brief description: The pangolin is a solitary, nocturnal mammal. When it perceives a threat it covers its head with its front legs, revealing only its armour of scales...
+### Location
 
-Fun fact: Apart from being the apparent cause of the coronavirus. Their name ‘pangolin’ is derived from the Malay word ‘pengguling’, which loosely translates as ‘something that rolls up’, and indeed they do! To defend themselves when they feel threatened, the small mammals roll themselves into a ball, just like hedgehogs and armadillos.
+It's habitat is in the bushlands, central African forests and savannahs, and the Asian pangolin ranges from Borneo to Pakistan.
+
+### Conservation status
+
+All species have been listed in the IUCN Red List of Threatened Species since 2008.
+
+### Description
+
+The pangolin is a solitary, nocturnal mammal. When it perceives a threat it covers its head with its front legs, revealing only its armour of scales...
+
+### Fun fact
+
+Apart from being the apparent cause of the coronavirus. Their name ‘pangolin’ is derived from the Malay word ‘pengguling’, which loosely translates as ‘something that rolls up’, and indeed they do! To defend themselves when they feel threatened, the small mammals roll themselves into a ball, just like hedgehogs and armadillos.
 
 ---
 
 - [Pangolin on worldwildlife.org](https://www.worldwildlife.org/species/pangolin)
 - [Pangolin family on Wikipedia](https://es.wikipedia.org/wiki/Manis)
+- [Pangolin family on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/search?taxonomies=101561&searchType=species)
+
+![Pangolin](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg/1600px-Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg?20120313012642)
 
 ## Iberian Lynx
 

@@ -7,11 +7,11 @@
 
 - [Evaluación del estado de conservación de los animales](#evaluación-del-estado-de-conservación-de-los-animales)
 - [Grulla](#grulla)
-- [Grulla coronilla roja](#grulla-coronilla-roja)
-  - [Localización](#localización)
-  - [Estado de conservación (año)](#estado-de-conservación-año)
-  - [Descripción](#descripción)
-  - [Curiosidad](#curiosidad)
+  - [Grulla coronilla roja](#grulla-coronilla-roja)
+    - [Localización](#localización)
+    - [Estado de conservación (año)](#estado-de-conservación-año)
+    - [Descripción](#descripción)
+    - [Curiosidad](#curiosidad)
 - [Panda rojo](#panda-rojo)
   - [Localización](#localización-1)
   - [Estado de conservación](#estado-de-conservación)
@@ -29,6 +29,10 @@
   - [Curiosidad](#curiosidad-3)
   - [Rata canguro](#rata-canguro)
 - [Pangolín](#pangolín)
+  - [Localización](#localización-4)
+  - [Estado de conservación](#estado-de-conservación-3)
+  - [Descripción](#descripción-4)
+  - [Curiosidad](#curiosidad-4)
 - [Lince ibérico](#lince-ibérico)
 - [Tortuga Lora](#tortuga-lora)
 
@@ -61,13 +65,13 @@ Varias especies de grullas están en peligro de extinción. Algunas de ellas son
 
 En el juego se ha elegido la especie de grulla coronilla roja para representar a esta especie.
 
-## Grulla coronilla roja
+### Grulla coronilla roja
 
-### Localización
+#### Localización
 
 En el este de Rusia, en la cuenca del Río Amur, y en China, Japón y otras partes del sudeste asiático.
 
-### Estado de conservación (año)
+#### Estado de conservación (año)
 
 2021 — Vulnerable (VU)
 2016 — En peligro (EN)
@@ -81,11 +85,11 @@ En el este de Rusia, en la cuenca del Río Amur, y en China, Japón y otras part
 1994 — Vulnerable (VU)
 1988 — Amenazado (T)
 
-### Descripción
+#### Descripción
 
 Estas grullas tienen el plumaje de color blanco brillante, con el cuello y las alas negras en el caso de los machos, y más bien grisáceas, en el de las hembras. En la cabeza tienen una coronilla desnuda de color rojo vivo, que pueden hinchar para indicar su estado de ánimo.
 
-### Curiosidad
+#### Curiosidad
 
 Cuando el líder se cansa, se traslada al final de la formación mientras otra asume la delantera. Las aves que van detrás graznan (producen un sonido propio de ellos) para alentar a las que están delante para mantener la velocidad.
 
@@ -208,18 +212,43 @@ Varias especies de ratas canguro están en peligro de extinción. Algunas de ell
 
 ## Pangolín
 
-Localización: Su hábitat se da en los bushlands, los bosques del centro de África y las sabanas, y el pangolín asiático habita entre Borneo hasta Pakistán.
+Existen 8 especies de pangolines, todas ellas en peligro de extinción.
 
-Estado de conservación (año): En peligro Crítico de extinción entre el año 2010 y 2015
+| Species                | Conservation status |
+| ---------------------- | ------------------- |
+| Pangolín Malayo        | En peligro crítico  |
+| Pangolín de Temminck   | Vulnerable          |
+| Pangolín filipino      | En peligro crítico  |
+| Pangolin Gigante       | En peligro          |
+| Pangolín arborícola    | En peligro          |
+| Pangolin de cola larga | Vulnerable          |
+| Pangolín Indio         | En peligro          |
+| Pangolín Chino         | En peligro crítico  |
 
-Breve descripción: El pangolín es un animal mamífero, solitario y de hábitos nocturnos. Cuando percibe una amenaza cubre la cabeza con sus patas delanteras, dejando ver únicamente su armadura de escamas.
+### Localización
 
-Fun fact: A parte de ser la aparente causa del coronavirus. Su nombre "pangolín" se deriva de la palabra malaya "pengguling", que se traduce vagamente como "algo que se enrolla", ¡y de hecho lo hacen! Para defenderse cuando se sienten amenazados, los pequeños mamíferos se enrollan en una bola, al igual que los erizos y los armadillos.
+Su hábitat se da en los matorrales, los bosques del centro de África y las sabanas, y el pangolín asiático habita entre Borneo hasta Pakistán.
+
+### Estado de conservación
+
+Todas las especies de pangolines están la lista roja de la UICN desde 2008.
+
+### Descripción
+
+El pangolín es un animal mamífero, solitario y de hábitos nocturnos. Cuando percibe una amenaza cubre la cabeza con sus patas delanteras, dejando ver únicamente su armadura de escamas.
+
+### Curiosidad
+
+A parte de ser la aparente causa del coronavirus. Su nombre "pangolín" se deriva de la palabra malaya "pengguling", que se traduce vagamente como "algo que se enrolla", ¡y de hecho lo hacen! Para defenderse cuando se sienten amenazados, los pequeños mamíferos se enrollan en una bola, al igual que los erizos y los armadillos.
 
 ---
 
 - [Pangolín en worldwildlife.org](https://www.worldwildlife.org/descubre-wwf/historias/pangolin)
+- [Curiosidades del pangolín](https://www.worldanimalprotection.cr/noticias-y-blogs/blogs/pangolin-datos-curiosos-animales-silvestres/)
 - [Familia de los pangolines en Wikipedia](https://es.wikipedia.org/wiki/Manis)
+- [Familia de los pangolines en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/search?taxonomies=101561&searchType=species)
+
+![Pangolín](https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg/1600px-Zoo_Leipzig_-_Chinesisches_Ohrenschuppentier.jpeg?20120313012642)
 
 ## Lince ibérico
 
