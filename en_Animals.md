@@ -7,8 +7,21 @@
 
 - [Animals conservation status assessment](#animals-conservation-status-assessment)
 - [Crane](#crane)
+- [Red-crowned Crane](#red-crowned-crane)
+  - [Location](#location)
+  - [Conservation status](#conservation-status)
+  - [Description](#description)
+  - [Fun fact](#fun-fact)
 - [Red panda](#red-panda)
+  - [Location](#location-1)
+  - [Conservation status](#conservation-status-1)
+  - [Description](#description-1)
+  - [Fun fact](#fun-fact-1)
 - [Eastern spotted skunk](#eastern-spotted-skunk)
+  - [Location](#location-2)
+  - [Conservation status](#conservation-status-2)
+  - [Description](#description-2)
+  - [Fun fact](#fun-fact-2)
 - [Kangaroo rat](#kangaroo-rat)
 - [Pangolin](#pangolin)
 - [Iberian Lynx](#iberian-lynx)
@@ -23,17 +36,6 @@
 [The International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org)
 
 ## Crane
-
-Red-crested Crane
-Location: Eastern Russia, in the Amur River basin, and in China, Japan and other parts of Southeast Asia.
-
-Conservation status (year): Critically endangered according to the IUCN.
-
-Brief description: These cranes have bright white plumage, with black neck and wings in the case of males, and rather greyish in the case of females. They have a bright red bare crown on their heads, which they may puff up to indicate their mood.
-
-Fun fact: When the leader gets tired, it moves to the back of the formation while another bird takes the lead. The birds behind squawk (produce a sound peculiar to them) to encourage those in front to maintain speed.
-
----
 
 Some crane species are endangered. Some of them are:
 
@@ -50,17 +52,65 @@ Some crane species are endangered. Some of them are:
 
 ![Crane](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/gruia.jpg)
 
+---
+
+In the game, the species of red-crowned crane has been chosen to represent this species.
+
+## Red-crowned Crane
+
+### Location
+
+In Eastern Russia, in the Amur River basin, and in China, Japan and other parts of Southeast Asia.
+
+### Conservation status
+
+2021 — Vulnerable (VU)
+2016 — Endangered (EN)
+2013 — Endangered (EN)
+2012 — Endangered (EN)
+2009 — Endangered (EN)
+2008 — Endangered (EN)
+2004 — Endangered (EN)
+2000 — Endangered (EN)
+1996 — Vulnerable (VU)
+1994 — Vulnerable (VU)
+1988 — Threatened (T)
+
+### Description
+
+These cranes have bright white plumage, with black necks and wings in the case of males, and rather greyish in the case of females. They have a bright red bare crown on their heads, which they may puff up to indicate their mood.
+
+### Fun fact
+
+When the leader gets tired, it moves to the back of the formation while another bird takes the lead. The birds behind squawk (produce a sound peculiar to them) to encourage those in front to maintain speed.
+
 ## Red panda
 
-Location: Inhabits temperate climates, in the mountains of Nepal and northern Burma, as well as some regions of central China.
-Conservation status: Endangered according to the IUCN Red List since 2015.
-Brief description: Small mammal with reddish fur and a ringed tail. It is mainly arboreal and solitary, feeding on bamboo, fruits and insects.
-Fun fact: These adorable animals are great sleepers!
+### Location
+
+Inhabits temperate climates, in the mountains of Nepal and northern Burma, as well as some regions of central China.
+
+### Conservation status
+
+Endangered according to the IUCN Red List since 2015.
+
+2015 — Endangered (EN)
+2008 — Vulnerable (VU)
+1996 — Endangered (EN)
+1994 — Vulnerable (V)
+1990 — Insufficiently Known (K)
+1988 — Insufficiently Known (K)
+
+### Description
+
+Small mammal with reddish fur and a ringed tail. It is mainly arboreal and solitary, feeding on bamboo, fruits and insects.
+
+### Fun fact
+
+These adorable animals are great sleepers!
 Red pandas tend to spend the day dozing in the treetops and become active in the evening, when they forage for more food. It might seem that the red panda is a lazy animal, but it is because it cannot digest cellulose, and as its diet is largely made up of bamboo leaves and shoots, it has a slow metabolism to adapt.
 
 ---
-
-Red pandas are endangered.
 
 - [Red panda on worldwildlife.org](https://www.worldwildlife.org/species/red-panda)
 - [Red panda on Wikipedia](https://en.wikipedia.org/wiki/Red_panda)
@@ -70,19 +120,31 @@ Red pandas are endangered.
 
 ## Eastern spotted skunk
 
-Location: Found in Belize, Costa Rica, El Salvador, Guatemala, Honduras, Mexico, and Nicaragua.
+### Location
 
-Conservation status (year): It is on the IUCN red list, but its numbers are now declining.
+It is found in Canada (southeast Manitoba and northwestern Ontario), the United States and northeastern Mexico.
 
-Brief description: Small skunk with white spots instead of stripes. It is characterised by its ability to spray a liquid with an extremely strong odour.
+### Conservation status
 
-Fun fact: The skunk lifts its hind legs and raises its tail, resting on its front legs: this is its way of warning what it is about to do, a gesture accompanied by a high-pitched warning sound. This mammal emits a liquid that can cause occasional blindness
+Vulnerable according to the IUCN Red List since 2015.
+
+2015 — Vulnerable (VU)
+2008 — Least Concern (LC)
+1996 — Lower Risk/least concern (LR/lc)
+
+### Description
+
+Small skunk with white spots instead of stripes. It is characterised by its ability to spray a liquid with an extremely strong odour.
+
+### Fun fact
+
+The skunk lifts its hind legs and raises its tail, resting on its front legs: this is its way of warning what it is about to do, a gesture accompanied by a high-pitched warning sound. This mammal emits a liquid that can cause occasional blindness.
 
 ---
 
-The eastern spotted skunk is an animal that is in a vulnerable situation of extinction.
-
 - [Eastern spotted skunk on Animalia](https://animalia.bio/eastern-spotted-skunk)
+- [Eastern spotted skunk on Wikipedia](https://en.wikipedia.org/wiki/Eastern_spotted_skunk)
+- [Eastern spotted skunk on the International Union for Conservation of Nature Red List of Threatened Species](https://www.iucnredlist.org/species/41636/45211474)
 
 ![A spotted skunk showing its unusual handstand posture. Photo by Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 

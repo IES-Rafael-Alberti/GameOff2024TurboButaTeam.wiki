@@ -164,10 +164,9 @@ Once the player has made at leat three pairs, the board will be able to be reset
 
 The palette centers red as the main accent color, and a non-radical black and white, using beige for the cards.
 
-<!-- Exported from Coolors.co - https://coolors.co/090909-ae2422-f2e2c7-ffffff -->
-
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 500 250" xml:space="preserve"><rect fill="#090909" x="0" y="0" width="125" height="220"/>,<rect fill="#ae2422" x="125" y="0" width="125" height="220"/>,<rect fill="#f2e2c7" x="250" y="0" width="125" height="220"/>,<rect fill="#ffffff" x="375" y="0" width="125" height="220"/><text x="10" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" fill="#ae2422">Exported from Coolors.co</text><text x="490" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" text-anchor="end" fill="#ae2422"> https://coolors.co/090909-ae2422-f2e2c7-ffffff</text>
-</svg>
+> ![Colour palette](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/paleta.png)
+>
+> Source: [Coolors](https://coolors.co/090909-ae2422-f2e2c7-ffffff)
 
 The idea is to pick up a dark fantasy style.
 

@@ -162,10 +162,9 @@ Una vez el jugador haya hecho al menos tres parejas, podrá reiniciar el tablero
 
 La paleta centra como color de acento el rojo, y un negro y blanco no radical pero bastante llamativo, utilizando un beige para las cartas.
 
-<!-- Exported from Coolors.co - https://coolors.co/090909-ae2422-f2e2c7-ffffff -->
-
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" viewBox="0 0 500 250" xml:space="preserve"><rect fill="#090909" x="0" y="0" width="125" height="220"/>,<rect fill="#ae2422" x="125" y="0" width="125" height="220"/>,<rect fill="#f2e2c7" x="250" y="0" width="125" height="220"/>,<rect fill="#ffffff" x="375" y="0" width="125" height="220"/><text x="10" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" fill="#ae2422">Exported from Coolors.co</text><text x="490" y="235" font-family="Arial" font-size="6" alignment-baseline="middle" text-anchor="end" fill="#ae2422"> https://coolors.co/090909-ae2422-f2e2c7-ffffff </text>
-</svg>
+> ![Paleta de colores](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/paleta.png)
+>
+> Source: [Coolors](https://coolors.co/090909-ae2422-f2e2c7-ffffff)
 
 La idea es tomar un estilo de fantasía oscura.
 

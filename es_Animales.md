@@ -7,8 +7,21 @@
 
 - [Evaluación del estado de conservación de los animales](#evaluación-del-estado-de-conservación-de-los-animales)
 - [Grulla](#grulla)
+- [Grulla coronilla roja](#grulla-coronilla-roja)
+  - [Localización](#localización)
+  - [Estado de conservación (año)](#estado-de-conservación-año)
+  - [Descripción](#descripción)
+  - [Curiosidad](#curiosidad)
 - [Panda rojo](#panda-rojo)
+  - [Localización](#localización-1)
+  - [Estado de conservación](#estado-de-conservación)
+  - [Descripción](#descripción-1)
+  - [Curiosidad](#curiosidad-1)
 - [Mofeta moteada oriental](#mofeta-moteada-oriental)
+  - [Localización](#localización-2)
+  - [Estado de conservación](#estado-de-conservación-1)
+  - [Descripción](#descripción-2)
+  - [Curiosidad](#curiosidad-2)
 - [Rata canguro / Jerbo de cuatro dedos](#rata-canguro--jerbo-de-cuatro-dedos)
 - [Pangolín](#pangolín)
 - [Lince ibérico](#lince-ibérico)
@@ -23,16 +36,6 @@
 [Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/)
 
 ## Grulla
-
-Localización: En el este de Rusia, en la cuenca del Río Amur, y en China, Japón y otras partes del sudeste asiático.
-
-Estado de conservación (año): En grave peligro de extinción según la IUCN.
-
-Breve descripción: Estas grullas tienen el plumaje de color blanco brillante, con el cuello y las alas negras en el caso de los machos, y más bien grisáceas, en el de las hembras. En la cabeza tienen una coronilla desnuda de color rojo vivo, que pueden hinchar para indicar su estado de ánimo.
-
-Fun fact: Cuando el líder se cansa, se traslada al final de la formación mientras otra asume la delantera. Las aves que van detrás graznan (producen un sonido propio de ellos) para alentar a las que están delante para mantener la velocidad.
-
----
 
 Varias especies de grullas están en peligro de extinción. Algunas de ellas son:
 
@@ -49,15 +52,62 @@ Varias especies de grullas están en peligro de extinción. Algunas de ellas son
 
 ![Grulla común](https://github.com/IES-Rafael-Alberti/GameOff2024TurboButaTeam/wiki/images/gruia.jpg)
 
+---
+
+En el juego se ha elegido la especie de grulla coronilla roja para representar a esta especie.
+
+## Grulla coronilla roja
+
+### Localización
+
+En el este de Rusia, en la cuenca del Río Amur, y en China, Japón y otras partes del sudeste asiático.
+
+### Estado de conservación (año)
+
+2021 — Vulnerable (VU)
+2016 — En peligro (EN)
+2013 — En peligro (EN)
+2012 — En peligro (EN)
+2009 — En peligro (EN)
+2008 — En peligro (EN)
+2004 — En peligro (EN)
+2000 — En peligro (EN)
+1996 — Vulnerable (VU)
+1994 — Vulnerable (VU)
+1988 — Amenazado (T)
+
+### Descripción
+
+Estas grullas tienen el plumaje de color blanco brillante, con el cuello y las alas negras en el caso de los machos, y más bien grisáceas, en el de las hembras. En la cabeza tienen una coronilla desnuda de color rojo vivo, que pueden hinchar para indicar su estado de ánimo.
+
+### Curiosidad
+
+Cuando el líder se cansa, se traslada al final de la formación mientras otra asume la delantera. Las aves que van detrás graznan (producen un sonido propio de ellos) para alentar a las que están delante para mantener la velocidad.
+
 ## Panda rojo
 
-Localización: habita climas templados, en las montañas de Nepal y del norte de Birmania, así como de algunas regiones del centro de China
+### Localización
 
-Estado de conservación : En peligro de extinción según la Lista Roja de la UICN desde 2015
+Habita climas templados, en las montañas de Nepal y del norte de Birmania, así como de algunas regiones del centro de China
 
-Breve descripción: Mamífero pequeño de pelaje rojizo y cola anillada. Es principalmente arbóreo y solitario, alimentándose de bambú, frutas e insectos.
+### Estado de conservación
 
-Fun fact: Estos adorables animales son grandes unos dormilones!!
+En peligro de extinción según la Lista Roja de la UICN desde 2015
+
+2015 — En peligro (EN)
+2008 — Vulnerable (VU)
+1996 — En peligro (EN)
+1994 — Vulnerable (V)
+1990 — Información insuficiente (K)
+1988 — Información insuficiente (K)
+
+### Descripción
+
+Mamífero pequeño de pelaje rojizo y cola anillada. Es principalmente arbóreo y solitario, alimentándose de bambú, frutas e insectos.
+
+### Curiosidad
+
+¡¡Estos adorables animales son grandes unos dormilones!!
 Los pandas rojos suelen pasarse el día dormitando en las copas de los árboles y volverse activos al atardecer, que es cuando se afana en buscar más comida. Podría parecer que el panda rojo es un animal perezoso, pero lo que sucede es que no puede digerir la celulosa, y al estar su dieta constituida en gran parte por hojas y brotes de bambú, su adaptación pasa por tener un metabolismo lento.
 
 ---
@@ -70,19 +120,31 @@ Los pandas rojos suelen pasarse el día dormitando en las copas de los árboles 
 
 ## Mofeta moteada oriental
 
-Localización: Se encuentra en Belice, Costa Rica, El Salvador, Guatemala, Honduras, México, y Nicaragua.
+### Localización
 
-Estado de conservación (año): Se encuentra en la lista roja de la UICN, pero su número hoy en día es decreciente.
+Se encuentra en Canadá (sudeste de Manitoba y noroeste de Ontario), Estados Unidos y noreste de México.
 
-Breve descripción: Pequeña mofeta con manchas blancas en lugar de rayas. Se caracteriza por su capacidad para rociar un líquido con un olor extremadamente fuerte.
+### Estado de conservación
 
-Fun fact: La Mofeta levanta las patas traseras y eleva la cola, apoyándose en las patas delanteras: es su manera de advertir lo que va a hacer, un gesto que acompaña de un sonido agudo de alerta. Este mamífero emite un líquido que puede causar ceguera puntual
+Vulnerable según la Lista Roja de la UICN desde 2015
+
+2015 — Vulnerable (VU)
+2008 — Bajo riesgo (LC)
+1996 — Bajo riesgo (LR/lc)
+
+### Descripción
+
+Pequeña mofeta con manchas blancas en lugar de rayas. Se caracteriza por su capacidad para rociar un líquido con un olor extremadamente fuerte.
+
+### Curiosidad
+
+Levanta las patas traseras y eleva la cola, apoyándose en las patas delanteras: es su manera de advertir lo que va a hacer, un gesto que acompaña de un sonido agudo de alerta. Este mamífero emite un líquido que puede causar ceguera puntual.
 
 ---
 
-La mofeta moteada oriental es un animal que se encuentra en situación de vulnerabilidad de extinción.
-
 - [Mofeta moteada oriental en Animalia](https://animalia.bio/es/eastern-spotted-skunk)
+- [Mofeta moteada oriental en Wikipedia](https://es.wikipedia.org/wiki/Spilogale_putorius)
+- [Mofeta moteada oriental en la Lista Roja de Especies Amenazadas de la Unión Internacional para la Conservación de la Naturaleza](https://www.iucnredlist.org/es/species/41636/45211474)
 
 ![Mofeta moteada oriental haciendo el pino. Foto por Shutterstock](https://dwr.virginia.gov/wp-content/uploads/media/Notes101923SpottedSkunkHandstand.jpg)
 
@@ -137,6 +199,8 @@ Estado de conservación (año): En peligro de extinción desde 1986, pero desde 
 Breve descripción: Es uno de los felinos más amenazados del mundo. Tiene un pelaje moteado y orejas con pinceles negros característicos. Se alimenta principalmente de conejos.
 
 Fun fact: Cada lince tiene un patrón único de manchas, como si fuera una huella digital y además una de las características más reconocibles del lince ibérico es su vista. Este felino se vale de ella para cazar y es que puede reconocer a un roedor a más de 75 metros de distancia, a un conejo a 300 metros y a un cervatillo a casi 500 metros.
+
+---
 
 ## Tortuga Lora
 
