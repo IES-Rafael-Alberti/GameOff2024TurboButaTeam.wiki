@@ -74,7 +74,10 @@ Music idem
 
 - Paula Rumeu Romero
 
-
 ## Agradecimientos Especiales
 
 - La Comunidad de Godot, por crear una gran herramienta 🤖
+- Mar, por su arte genial y consejos estéticos 🖌️
+- Antonio, por su ayuda en programación y su pensamiento ordenado 💻
+- Dino, por su apoyo diario 🐸
+- Javi, por su siempre disponible ayuda como \"Mago Linux\" 🧙‍♂️
