@@ -41,7 +41,7 @@
   - [UI](#ui)
   - [Controles](#controles)
   - [Mouse](#mouse)
-  - [Controller](#controller)
+  - [Touch screen](#touch-screen)
 
 </details>
 
@@ -205,6 +205,6 @@ The user interface will be divided into two parts, one for the board and the bat
 
 Clicks
 
-### Controller
+### Touch screen
 
-Joystick + X to select.
+Touch

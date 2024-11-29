@@ -41,7 +41,7 @@
   - [UI](#ui)
   - [Controles](#controles)
     - [Ratón](#ratón)
-    - [Mando](#mando)
+    - [Pantalla táctil](#pantalla-táctil)
 
 </details>
 
@@ -202,6 +202,6 @@ La interfaz de usuario se dividirá en dos partes, una para el tablero y el batt
 
 Clicks
 
-#### Mando
+#### Pantalla táctil
 
-Joystick + X para seleccionar
+Tocar

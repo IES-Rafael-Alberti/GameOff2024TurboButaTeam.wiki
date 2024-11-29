@@ -23,14 +23,15 @@ Recursos externos utilizados en el proyecto con sus respectivas licencias.
 
 ## Imágenes
 
-| Enlace                                       |            Licencia            |
-| -------------------------------------------- | :----------------------------: |
-| [Godot logo](https://godotengine.org/press/) | [![cc-by][cc-by-image]][cc-by] |
-| assets/shadersTextures/2773-v7.jpg           |                                |
-| assets/logo/output-onlinepngtools.png        |                                |
-| assets/shadersTextures/burnNoise.png         |                                |
+| Enlace                                                            |            Licencia            |
+| ----------------------------------------------------------------- | :----------------------------: |
+| [Godot logo](https://godotengine.org/press/)                      | [![cc-by][cc-by-image]][cc-by] |
+| [Godot logo con colores editados](assets/logo/output-onlinepngtools.png) | [![cc-by][cc-by-image]][cc-by] |
+
 
 ## Sonido
+
+#TODO: Licencia de los sonidos que metió Javi
 
 | Enlace                                                                                             |            Licencia            |
 | -------------------------------------------------------------------------------------------------- | :----------------------------: |
